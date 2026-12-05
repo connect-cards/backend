@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-12",
+    "groups": [
+        {
+            "id": "2027-01-12-g1",
+            "type": "morphological_family",
+            "difficulty": "easy",
+            "title": "carry forms",
+            "words": [
+                "port",
+                "import",
+                "export",
+                "portable"
+            ]
+        },
+        {
+            "id": "2027-01-12-g2",
+            "type": "synonym",
+            "difficulty": "medium",
+            "title": "brief",
+            "words": [
+                "terse",
+                "succinct",
+                "pithy",
+                "laconic"
+            ]
+        },
+        {
+            "id": "2027-01-12-g3",
+            "type": "sound_association",
+            "difficulty": "hard",
+            "title": "sharp cries",
+            "words": [
+                "shriek",
+                "screech",
+                "yelp",
+                "skirl"
+            ]
+        },
+        {
+            "id": "2027-01-12-g4",
+            "type": "emotional_tone",
+            "difficulty": "very_hard",
+            "title": "calm moods",
+            "words": [
+                "equable",
+                "serene",
+                "stolid",
+                "placid"
+            ]
+        }
+    ]
+}

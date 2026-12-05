@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-30",
+    "groups": [
+        {
+            "id": "2027-01-30-g1",
+            "type": "profession_domain",
+            "difficulty": "easy",
+            "title": "seamstress tools",
+            "words": [
+                "thimble",
+                "bobbin",
+                "shears",
+                "bodkin"
+            ]
+        },
+        {
+            "id": "2027-01-30-g2",
+            "type": "informal_register",
+            "difficulty": "medium",
+            "title": "criticize",
+            "words": [
+                "diss",
+                "slag",
+                "trash",
+                "dump"
+            ]
+        },
+        {
+            "id": "2027-01-30-g3",
+            "type": "etymological_relation",
+            "difficulty": "hard",
+            "title": "water roots",
+            "words": [
+                "aquatic",
+                "fluvial",
+                "lacustrine",
+                "riparian"
+            ]
+        },
+        {
+            "id": "2027-01-30-g4",
+            "type": "semantic_field",
+            "difficulty": "very_hard",
+            "title": "speech defects",
+            "words": [
+                "lisp",
+                "stammer",
+                "rhotacism",
+                "sigmatism"
+            ]
+        }
+    ]
+}

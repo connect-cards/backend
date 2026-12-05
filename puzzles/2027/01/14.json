@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-14",
+    "groups": [
+        {
+            "id": "2027-01-14-g1",
+            "type": "semantic_field",
+            "difficulty": "easy",
+            "title": "law courts",
+            "words": [
+                "bench",
+                "bar",
+                "dock",
+                "clerk"
+            ]
+        },
+        {
+            "id": "2027-01-14-g2",
+            "type": "thematic_association",
+            "difficulty": "medium",
+            "title": "beekeeping",
+            "words": [
+                "apiary",
+                "smoker",
+                "hive",
+                "comb"
+            ]
+        },
+        {
+            "id": "2027-01-14-g3",
+            "type": "literary_register",
+            "difficulty": "hard",
+            "title": "poetic sorrow",
+            "words": [
+                "woe",
+                "dirge",
+                "lament",
+                "mournful"
+            ]
+        },
+        {
+            "id": "2027-01-14-g4",
+            "type": "synonym",
+            "difficulty": "very_hard",
+            "title": "sudden attacks",
+            "words": [
+                "foray",
+                "incursion",
+                "sally",
+                "sortie"
+            ]
+        }
+    ]
+}

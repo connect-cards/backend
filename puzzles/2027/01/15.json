@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-15",
+    "groups": [
+        {
+            "id": "2027-01-15-g1",
+            "type": "emotional_tone",
+            "difficulty": "easy",
+            "title": "irritable moods",
+            "words": [
+                "testy",
+                "snappish",
+                "peevish",
+                "cross"
+            ]
+        },
+        {
+            "id": "2027-01-15-g2",
+            "type": "thematic_association",
+            "difficulty": "medium",
+            "title": "sewing kit",
+            "words": [
+                "thimble",
+                "bobbin",
+                "shears",
+                "awl"
+            ]
+        },
+        {
+            "id": "2027-01-15-g3",
+            "type": "synonym",
+            "difficulty": "hard",
+            "title": "dullness",
+            "words": [
+                "torpor",
+                "lassitude",
+                "ennui",
+                "tedium"
+            ]
+        },
+        {
+            "id": "2027-01-15-g4",
+            "type": "informal_register",
+            "difficulty": "very_hard",
+            "title": "worthless person",
+            "words": [
+                "git",
+                "heel",
+                "lout",
+                "cad"
+            ]
+        }
+    ]
+}

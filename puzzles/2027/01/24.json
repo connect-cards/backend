@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-24",
+    "groups": [
+        {
+            "id": "2027-01-24-g1",
+            "type": "semantic_field",
+            "difficulty": "easy",
+            "title": "small valleys",
+            "words": [
+                "combe",
+                "dale",
+                "glen",
+                "vale"
+            ]
+        },
+        {
+            "id": "2027-01-24-g2",
+            "type": "emotional_tone",
+            "difficulty": "medium",
+            "title": "bitter moods",
+            "words": [
+                "acerbic",
+                "caustic",
+                "jaundiced",
+                "snide"
+            ]
+        },
+        {
+            "id": "2027-01-24-g3",
+            "type": "profession_domain",
+            "difficulty": "hard",
+            "title": "mapmaking",
+            "words": [
+                "atlas",
+                "contour",
+                "legend",
+                "scale"
+            ]
+        },
+        {
+            "id": "2027-01-24-g4",
+            "type": "morphological_family",
+            "difficulty": "very_hard",
+            "title": "turn forms",
+            "words": [
+                "contort",
+                "retort",
+                "torque",
+                "torsion"
+            ]
+        }
+    ]
+}

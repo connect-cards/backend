@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-22",
+    "groups": [
+        {
+            "id": "2027-01-22-g1",
+            "type": "physical_trait",
+            "difficulty": "easy",
+            "title": "skin textures",
+            "words": [
+                "callous",
+                "freckled",
+                "hirsute",
+                "sallow"
+            ]
+        },
+        {
+            "id": "2027-01-22-g2",
+            "type": "profession_domain",
+            "difficulty": "medium",
+            "title": "legal writing",
+            "words": [
+                "brief",
+                "clause",
+                "statute",
+                "tort"
+            ]
+        },
+        {
+            "id": "2027-01-22-g3",
+            "type": "morphological_family",
+            "difficulty": "hard",
+            "title": "carry forms",
+            "words": [
+                "confer",
+                "defer",
+                "offer",
+                "suffer"
+            ]
+        },
+        {
+            "id": "2027-01-22-g4",
+            "type": "etymological_relation",
+            "difficulty": "very_hard",
+            "title": "cut words",
+            "words": [
+                "carve",
+                "gash",
+                "incise",
+                "sever"
+            ]
+        }
+    ]
+}

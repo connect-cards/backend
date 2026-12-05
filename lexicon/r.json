@@ -3842,5 +3842,276 @@
                 "The instrument sounded reedy in the recording."
             ]
         }
+    ],
+    "rend": [
+        {
+            "part_of_speech": "verb",
+            "definition": "to tear something forcefully",
+            "synonyms": [
+                "tear",
+                "rip",
+                "split",
+                "shred"
+            ],
+            "examples": [
+                "The rope began to rend as the weight increased.",
+                "Wind can rend old paper if it gets inside."
+            ]
+        }
+    ],
+    "rent": [
+        {
+            "part_of_speech": "noun",
+            "definition": "money paid regularly to use a home, room, or piece of land",
+            "synonyms": [
+                "lease payment",
+                "tenancy payment"
+            ],
+            "examples": [
+                "The rent is due on the first of every month.",
+                "She pays rent for an apartment near the station."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to allow a place or property to be used in exchange for rent",
+            "synonyms": [
+                "lease",
+                "let",
+                "rent out"
+            ],
+            "examples": [
+                "They rent the house to students each year.",
+                "The company rents office space downtown."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a tear or split in something",
+            "synonyms": [
+                "tear",
+                "rip",
+                "split",
+                "crack"
+            ],
+            "examples": [
+                "There was a rent in the jacket near the pocket.",
+                "The fabric showed a rent after the accident."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to tear or split",
+            "synonyms": [
+                "tear",
+                "rip",
+                "rend",
+                "split"
+            ],
+            "examples": [
+                "The storm rent the sail into pieces.",
+                "The old banner finally rent along the seam."
+            ]
+        }
+    ],
+    "riven": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "torn apart or split, often by strong force",
+            "synonyms": [
+                "torn",
+                "split",
+                "cracked",
+                "fractured"
+            ],
+            "examples": [
+                "The road was riven by deep cracks.",
+                "His voice sounded riven with emotion."
+            ]
+        }
+    ],
+    "rending": [
+        {
+            "part_of_speech": "noun",
+            "definition": "the act of tearing or splitting something forcefully",
+            "synonyms": [
+                "tearing",
+                "tearing apart",
+                "splitting"
+            ],
+            "examples": [
+                "The rending of the fabric was visible from a distance.",
+                "They watched the rending of the old metal sheet."
+            ]
+        },
+        {
+            "part_of_speech": "adjective",
+            "definition": "causing very strong emotional pain or distress",
+            "synonyms": [
+                "heartbreaking",
+                "painful",
+                "agonizing"
+            ],
+            "examples": [
+                "It was a rending loss for the whole family.",
+                "She described a rending moment during the hearing."
+            ]
+        }
+    ],
+    "rubbish": [
+        {
+            "part_of_speech": "noun",
+            "definition": "waste materials that are thrown away",
+            "synonyms": [
+                "trash",
+                "garbage",
+                "waste",
+                "junk"
+            ],
+            "examples": [
+                "Don’t leave rubbish on the floor.",
+                "We took the rubbish out after dinner."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "untrue or worthless statements, used in informal speech",
+            "synonyms": [
+                "nonsense",
+                "nonsense talk",
+                "balderdash",
+                "twaddle"
+            ],
+            "examples": [
+                "That’s rubbish, and you know it.",
+                "His explanation sounded like rubbish."
+            ]
+        }
+    ],
+    "roll": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a circular movement of something, or an instance of it",
+            "synonyms": [
+                "rotation",
+                "turn",
+                "turning"
+            ],
+            "examples": [
+                "The ball made a roll across the floor.",
+                "We heard a roll of thunder."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a small round piece of bread or pastry",
+            "synonyms": [
+                "bread roll",
+                "bun"
+            ],
+            "examples": [
+                "She bought two rolls for breakfast.",
+                "The rolls were warm from the oven."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a list or register of names",
+            "synonyms": [
+                "list",
+                "record",
+                "register"
+            ],
+            "examples": [
+                "He was added to the roll of members.",
+                "The event required your name on the roll."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to move by turning over and over, usually along a surface",
+            "synonyms": [
+                "turn",
+                "rotate",
+                "glide"
+            ],
+            "examples": [
+                "The tire rolled down the hill.",
+                "She rolled the blanket into a tight bundle."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to cause something to move as a series of repeated movements or waves",
+            "synonyms": [
+                "spread",
+                "move",
+                "surge"
+            ],
+            "examples": [
+                "A wave of laughter rolled through the room.",
+                "The sound rolled across the valley."
+            ]
+        }
+    ],
+    "recipe": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a set of instructions for making a dish or drink",
+            "synonyms": [
+                "instructions",
+                "method",
+                "how-to"
+            ],
+            "examples": [
+                "I found a recipe for homemade pasta.",
+                "Follow the recipe carefully for best results."
+            ]
+        }
+    ],
+    "rhotacism": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a sound change in which an r-like sound replaces another sound in a word",
+            "synonyms": [
+                "r-sound change",
+                "sound substitution"
+            ],
+            "examples": [
+                "Rhotacism is common in the history of some languages.",
+                "The linguist described rhotacism in the change from one vowel to another."
+            ]
+        }
+    ],
+    "riparian": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "related to the banks of rivers and streams",
+            "synonyms": [
+                "riverbank",
+                "streamside",
+                "of river banks"
+            ],
+            "examples": [
+                "Riparian plants help prevent erosion.",
+                "They protect riparian areas around the river."
+            ]
+        }
+    ],
+    "reek": [
+        {
+            "part_of_speech": "verb",
+            "definition": "to smell extremely unpleasantly",
+            "synonyms": [
+                "stink",
+                "smell bad",
+                "stink of",
+                "smell strongly"
+            ],
+            "examples": [
+                "The room started to reek after the trash was left overnight.",
+                "Garbage can reek if it is not taken out."
+            ]
+        }
     ]
 }

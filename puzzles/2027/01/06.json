@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-06",
+    "groups": [
+        {
+            "id": "2027-01-06-g1",
+            "type": "semantic_field",
+            "difficulty": "easy",
+            "title": "coastal landforms",
+            "words": [
+                "dune",
+                "cliff",
+                "inlet",
+                "shoal"
+            ]
+        },
+        {
+            "id": "2027-01-06-g2",
+            "type": "physical_trait",
+            "difficulty": "medium",
+            "title": "gaunt features",
+            "words": [
+                "sallow",
+                "cadaverous",
+                "wiry",
+                "stooped"
+            ]
+        },
+        {
+            "id": "2027-01-06-g3",
+            "type": "synonym",
+            "difficulty": "hard",
+            "title": "briefly visible",
+            "words": [
+                "fleeting",
+                "evanescent",
+                "momentary",
+                "transient"
+            ]
+        },
+        {
+            "id": "2027-01-06-g4",
+            "type": "sound_association",
+            "difficulty": "very_hard",
+            "title": "bell sounds",
+            "words": [
+                "clang",
+                "clank",
+                "peal",
+                "tocsin"
+            ]
+        }
+    ]
+}

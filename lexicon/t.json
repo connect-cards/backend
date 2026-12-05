@@ -3584,5 +3584,110 @@
                 "The deer hid in the thicket near the fence."
             ]
         }
+    ],
+    "torpor": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a state of physical or mental inactivity and low energy",
+            "synonyms": [
+                "apathy",
+                "lethargy",
+                "inactivity",
+                "dullness"
+            ],
+            "examples": [
+                "After the long meeting, she fell into torpor.",
+                "The illness caused torpor and slowed his recovery."
+            ]
+        }
+    ],
+    "tedium": [
+        {
+            "part_of_speech": "noun",
+            "definition": "boredom caused by something that is repetitive or dull",
+            "synonyms": [
+                "boredom",
+                "monotony",
+                "weariness",
+                "tiringness"
+            ],
+            "examples": [
+                "The job was repetitive, and the tedium made her lose interest.",
+                "He tried to break the tedium of daily chores."
+            ]
+        }
+    ],
+    "township": [
+        {
+            "part_of_speech": "noun",
+            "definition": "an area of land with a local government, especially in some countries",
+            "synonyms": [
+                "district",
+                "municipality",
+                "community"
+            ],
+            "examples": [
+                "The township approved a new bus route.",
+                "She lives in a small township outside the city."
+            ]
+        }
+    ],
+    "tin": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a chemical element, a soft metal used to make containers and alloys",
+            "synonyms": [
+                "sn"
+            ],
+            "examples": [
+                "Tin is used to coat steel to prevent rust.",
+                "The can is made from tin."
+            ]
+        }
+    ],
+    "twang": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a sharp ringing sound, often from a stretched string or metal object",
+            "synonyms": [
+                "ring",
+                "snap",
+                "clang",
+                "buzz"
+            ],
+            "examples": [
+                "I heard a twang when the string snapped.",
+                "The guitar had a bright twang."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to make a sharp ringing sound",
+            "synonyms": [
+                "ring",
+                "snap",
+                "clang",
+                "ting"
+            ],
+            "examples": [
+                "The wire twanged in the wind.",
+                "A nail twanged against the metal railing."
+            ]
+        }
+    ],
+    "troupe": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a group of performers, such as actors, dancers, or circus workers",
+            "synonyms": [
+                "company",
+                "group",
+                "ensemble"
+            ],
+            "examples": [
+                "A comedy troupe performed in the theater.",
+                "The troupe traveled from city to city."
+            ]
+        }
     ]
 }

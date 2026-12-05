@@ -2502,5 +2502,151 @@
                 "The project is still in a state of flux."
             ]
         }
+    ],
+    "firmament": [
+        {
+            "part_of_speech": "noun",
+            "definition": "the sky, especially in a religious or poetic sense",
+            "synonyms": [
+                "sky",
+                "heavens",
+                "firm"
+            ],
+            "examples": [
+                "In old writings, the firmament is described as covering the earth.",
+                "They used the word firmament to mean the wide sky."
+            ]
+        }
+    ],
+    "forearm": [
+        {
+            "part_of_speech": "noun",
+            "definition": "the part of the arm between the elbow and the wrist",
+            "synonyms": [
+                "lower arm"
+            ],
+            "examples": [
+                "She twisted her forearm while lifting the box.",
+                "The doctor checked the forearm for swelling."
+            ]
+        }
+    ],
+    "forebear": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a person who lived before you, especially an ancestor",
+            "synonyms": [
+                "ancestor",
+                "predecessor",
+                "ancestor person"
+            ],
+            "examples": [
+                "Her forebears came from Ireland.",
+                "We studied our forebears’ history."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to prevent something from happening, especially by doing something in advance",
+            "synonyms": [
+                "prevent",
+                "stop",
+                "ward off",
+                "head off"
+            ],
+            "examples": [
+                "The plan is meant to forebear future problems.",
+                "They tried to forebear delays by preparing earlier."
+            ]
+        }
+    ],
+    "forebode": [
+        {
+            "part_of_speech": "verb",
+            "definition": "to be a sign that something bad may happen",
+            "synonyms": [
+                "predict",
+                "signal",
+                "portend",
+                "warn"
+            ],
+            "examples": [
+                "Dark clouds forebode a storm.",
+                "The sudden silence foreboded trouble."
+            ]
+        }
+    ],
+    "foreword": [
+        {
+            "part_of_speech": "noun",
+            "definition": "an introduction at the beginning of a book, usually written by someone other than the author",
+            "synonyms": [
+                "introduction",
+                "preface"
+            ],
+            "examples": [
+                "The foreword explains why the book was written.",
+                "She wrote a short foreword for the new edition."
+            ]
+        }
+    ],
+    "fender": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a protective device on a vehicle or boat that prevents damage from contact",
+            "synonyms": [
+                "bumper",
+                "buffer",
+                "protection"
+            ],
+            "examples": [
+                "The boat hit the dock, but the fender prevented serious damage.",
+                "He replaced the damaged fender on the car."
+            ]
+        }
+    ],
+    "foretell": [
+        {
+            "part_of_speech": "verb",
+            "definition": "to say that something will happen in the future",
+            "synonyms": [
+                "predict",
+                "prophesy",
+                "forecast",
+                "tell in advance"
+            ],
+            "examples": [
+                "Scientists can sometimes foretell weather patterns.",
+                "The signs seemed to foretell a difficult week."
+            ]
+        }
+    ],
+    "forelock": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a lock or section of hair that falls over the front of the head",
+            "synonyms": [
+                "front hair",
+                "lock of hair"
+            ],
+            "examples": [
+                "He combed the forelock to the side.",
+                "A forelock covered part of his forehead."
+            ]
+        }
+    ],
+    "fluvial": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "related to rivers and river processes",
+            "synonyms": [
+                "river-related",
+                "of rivers"
+            ],
+            "examples": [
+                "Fluvial deposits can form fertile soil.",
+                "The fluvial landscape includes meanders and floodplains."
+            ]
+        }
     ]
 }

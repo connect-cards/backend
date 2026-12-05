@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-26",
+    "groups": [
+        {
+            "id": "2027-01-26-g1",
+            "type": "thematic_association",
+            "difficulty": "easy",
+            "title": "harbor things",
+            "words": [
+                "wharf",
+                "jetty",
+                "bollard",
+                "fender"
+            ]
+        },
+        {
+            "id": "2027-01-26-g2",
+            "type": "sound_association",
+            "difficulty": "medium",
+            "title": "initial gl",
+            "words": [
+                "gleam",
+                "glib",
+                "glower",
+                "glut"
+            ]
+        },
+        {
+            "id": "2027-01-26-g3",
+            "type": "morphological_family",
+            "difficulty": "hard",
+            "title": "with over",
+            "words": [
+                "overawe",
+                "overrun",
+                "overstate",
+                "overhang"
+            ]
+        },
+        {
+            "id": "2027-01-26-g4",
+            "type": "semantic_field",
+            "difficulty": "very_hard",
+            "title": "speech defects",
+            "words": [
+                "lisp",
+                "stammer",
+                "burr",
+                "rhotacism"
+            ]
+        }
+    ]
+}

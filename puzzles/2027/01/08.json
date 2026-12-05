@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-08",
+    "groups": [
+        {
+            "id": "2027-01-08-g1",
+            "type": "synonym",
+            "difficulty": "easy",
+            "title": "calm",
+            "words": [
+                "placid",
+                "serene",
+                "tranquil",
+                "equable"
+            ]
+        },
+        {
+            "id": "2027-01-08-g2",
+            "type": "morphological_family",
+            "difficulty": "medium",
+            "title": "break forms",
+            "words": [
+                "rend",
+                "rent",
+                "riven",
+                "rending"
+            ]
+        },
+        {
+            "id": "2027-01-08-g3",
+            "type": "semantic_field",
+            "difficulty": "hard",
+            "title": "marsh plants",
+            "words": [
+                "sedge",
+                "reed",
+                "rush",
+                "cattail"
+            ]
+        },
+        {
+            "id": "2027-01-08-g4",
+            "type": "informal_register",
+            "difficulty": "very_hard",
+            "title": "nosy people",
+            "words": [
+                "snoop",
+                "pryer",
+                "meddler",
+                "butinsky"
+            ]
+        }
+    ]
+}

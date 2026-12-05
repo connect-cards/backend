@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-10",
+    "groups": [
+        {
+            "id": "2027-01-10-g1",
+            "type": "literary_register",
+            "difficulty": "easy",
+            "title": "poetic words",
+            "words": [
+                "oft",
+                "ere",
+                "thy",
+                "hence"
+            ]
+        },
+        {
+            "id": "2027-01-10-g2",
+            "type": "thematic_association",
+            "difficulty": "medium",
+            "title": "winter weather",
+            "words": [
+                "sleet",
+                "rime",
+                "slush",
+                "flurry"
+            ]
+        },
+        {
+            "id": "2027-01-10-g3",
+            "type": "physical_trait",
+            "difficulty": "hard",
+            "title": "bent shapes",
+            "words": [
+                "crooked",
+                "gnarled",
+                "contorted",
+                "sinuous"
+            ]
+        },
+        {
+            "id": "2027-01-10-g4",
+            "type": "emotional_tone",
+            "difficulty": "very_hard",
+            "title": "scornful attitudes",
+            "words": [
+                "supercilious",
+                "disdainful",
+                "haughty",
+                "sniffy"
+            ]
+        }
+    ]
+}

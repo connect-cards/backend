@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-28",
+    "groups": [
+        {
+            "id": "2027-01-28-g1",
+            "type": "physical_trait",
+            "difficulty": "easy",
+            "title": "pale complexion",
+            "words": [
+                "wan",
+                "sallow",
+                "ashy",
+                "cadaverous"
+            ]
+        },
+        {
+            "id": "2027-01-28-g2",
+            "type": "etymological_relation",
+            "difficulty": "medium",
+            "title": "carry roots",
+            "words": [
+                "convey",
+                "vector",
+                "deviate",
+                "vehicle"
+            ]
+        },
+        {
+            "id": "2027-01-28-g3",
+            "type": "thematic_association",
+            "difficulty": "hard",
+            "title": "alchemy",
+            "words": [
+                "retort",
+                "crucible",
+                "athanor",
+                "elixir"
+            ]
+        },
+        {
+            "id": "2027-01-28-g4",
+            "type": "morphological_family",
+            "difficulty": "very_hard",
+            "title": "with fore",
+            "words": [
+                "foretell",
+                "forbear",
+                "foreclose",
+                "forelock"
+            ]
+        }
+    ]
+}

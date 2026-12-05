@@ -1193,5 +1193,217 @@
                 "Okra can be boiled, fried, or roasted."
             ]
         }
+    ],
+    "obverse": [
+        {
+            "part_of_speech": "noun",
+            "definition": "the front side of a coin or medal",
+            "synonyms": [
+                "front",
+                "heads",
+                "face"
+            ],
+            "examples": [
+                "The year is printed on the obverse.",
+                "Look at the obverse for the main image."
+            ]
+        },
+        {
+            "part_of_speech": "adjective",
+            "definition": "on the front side of something, such as a coin or medal",
+            "synonyms": [
+                "front",
+                "facing"
+            ],
+            "examples": [
+                "The obverse side shows the king’s profile."
+            ]
+        }
+    ],
+    "occupy": [
+        {
+            "part_of_speech": "verb",
+            "definition": "to take up space or time",
+            "synonyms": [
+                "use",
+                "fill",
+                "take up",
+                "claim"
+            ],
+            "examples": [
+                "The new project will occupy most of next week.",
+                "The chair occupied the corner of the room."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to hold a place, especially in war or government",
+            "synonyms": [
+                "control",
+                "hold",
+                "take over"
+            ],
+            "examples": [
+                "The country was forced to occupy the small town.",
+                "The troops occupy the area until further notice."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to provide a job or role for someone",
+            "synonyms": [
+                "employ",
+                "give work to"
+            ],
+            "examples": [
+                "She occupies a senior position in the company.",
+                "The job occupies her time every day."
+            ]
+        }
+    ],
+    "odds": [
+        {
+            "part_of_speech": "noun",
+            "definition": "the chances that something will happen or will not happen",
+            "synonyms": [
+                "chances",
+                "likelihood",
+                "probability"
+            ],
+            "examples": [
+                "The odds of rain are high today.",
+                "Despite the odds, they won the game."
+            ]
+        }
+    ],
+    "overrun": [
+        {
+            "part_of_speech": "verb",
+            "definition": "to spread over an area so that it becomes difficult to control",
+            "synonyms": [
+                "flood",
+                "invade",
+                "overwhelm",
+                "take over"
+            ],
+            "examples": [
+                "The weeds overran the garden after we stopped watering it.",
+                "The city was overrun by the enemy."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to continue longer than planned, causing problems",
+            "synonyms": [
+                "run over",
+                "exceed",
+                "go beyond"
+            ],
+            "examples": [
+                "The meeting overran by an hour.",
+                "The project timeline was overrun."
+            ]
+        }
+    ],
+    "overstate": [
+        {
+            "part_of_speech": "verb",
+            "definition": "to describe something as more extreme or important than it really is",
+            "synonyms": [
+                "exaggerate",
+                "inflate",
+                "magnify",
+                "overemphasize"
+            ],
+            "examples": [
+                "Don’t overstate the problem; it’s smaller than it sounds.",
+                "The report overstates how much the cost will rise."
+            ]
+        }
+    ],
+    "overhang": [
+        {
+            "part_of_speech": "verb",
+            "definition": "to hang over something so that it extends above and beyond",
+            "synonyms": [
+                "hang over",
+                "project",
+                "extend"
+            ],
+            "examples": [
+                "The branches overhang the path.",
+                "A sign overhangs the entrance."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "something that hangs over, especially above a road or edge",
+            "synonyms": [
+                "overhang section",
+                "projection"
+            ],
+            "examples": [
+                "The overhang protected us from the rain.",
+                "Be careful under the overhang during windy weather."
+            ]
+        }
+    ],
+    "optical": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "related to vision or the behavior of light",
+            "synonyms": [
+                "visual",
+                "light-based",
+                "related to optics"
+            ],
+            "examples": [
+                "They sell optical lenses for glasses.",
+                "Optical signals carry information through light."
+            ]
+        }
+    ],
+    "optics": [
+        {
+            "part_of_speech": "noun",
+            "definition": "the branch of physics that studies light and how it behaves",
+            "synonyms": [
+                "light science",
+                "science of light"
+            ],
+            "examples": [
+                "She studied optics in college.",
+                "Optics helps explain how lenses focus light."
+            ]
+        }
+    ],
+    "optician": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a person who checks eyesight and sells or fits glasses or contact lenses",
+            "synonyms": [
+                "eye care professional"
+            ],
+            "examples": [
+                "The optician adjusted her glasses for comfort.",
+                "She booked an appointment with an optician."
+            ]
+        }
+    ],
+    "odor": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a smell, especially one that is noticeable",
+            "synonyms": [
+                "smell",
+                "scent",
+                "odour",
+                "aroma"
+            ],
+            "examples": [
+                "The odor from the kitchen was strong.",
+                "She noticed an unusual odor in the hallway."
+            ]
+        }
     ]
 }
