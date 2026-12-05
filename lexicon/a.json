@@ -4001,5 +4001,89 @@
                 "She made an acidulous remark during the meeting."
             ]
         }
+    ],
+    "averse": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "unwilling or not liking something",
+            "synonyms": [
+                "reluctant",
+                "unwilling",
+                "disinclined",
+                "opposed"
+            ],
+            "examples": [
+                "She is averse to taking risks.",
+                "He was averse to loud music in the office."
+            ]
+        }
+    ],
+    "alloy": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a mixture of metals made to improve properties such as strength or resistance to corrosion",
+            "synonyms": [
+                "metal mixture",
+                "composite metal"
+            ],
+            "examples": [
+                "Stainless steel is an alloy of iron and other metals.",
+                "The tools are made from a light alloy."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to combine metals to form an alloy",
+            "synonyms": [
+                "mix",
+                "blend"
+            ],
+            "examples": [
+                "They alloyed copper with tin to make bronze.",
+                "The factory alloys several metals for the new part."
+            ]
+        }
+    ],
+    "apiary": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a place where beehives are kept for bees to produce honey",
+            "synonyms": [
+                "bee yard",
+                "bee farm"
+            ],
+            "examples": [
+                "The apiary is located behind the visitor center.",
+                "He visited the apiary to learn about beekeeping."
+            ]
+        }
+    ],
+    "anaphora": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a rhetorical technique where words are repeated at the beginning of successive phrases or sentences",
+            "synonyms": [
+                "repetition",
+                "word repetition",
+                "parallel repetition"
+            ],
+            "examples": [
+                "Anaphora can make a speech sound stronger.",
+                "In the poem, anaphora is used to build rhythm."
+            ]
+        }
+    ],
+    "atlas": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a book of maps, often including information about countries and regions",
+            "synonyms": [
+                "map book"
+            ],
+            "examples": [
+                "We used an atlas to plan our route.",
+                "The atlas shows the rivers and mountains clearly."
+            ]
+        }
     ]
 }

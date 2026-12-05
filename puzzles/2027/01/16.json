@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-16",
+    "groups": [
+        {
+            "id": "2027-01-16-g1",
+            "type": "synonym",
+            "difficulty": "easy",
+            "title": "thin",
+            "words": [
+                "gaunt",
+                "lean",
+                "spare",
+                "meager"
+            ]
+        },
+        {
+            "id": "2027-01-16-g2",
+            "type": "informal_register",
+            "difficulty": "medium",
+            "title": "nonsense",
+            "words": [
+                "drivel",
+                "tripe",
+                "twaddle",
+                "baloney"
+            ]
+        },
+        {
+            "id": "2027-01-16-g3",
+            "type": "etymological_relation",
+            "difficulty": "hard",
+            "title": "heart roots",
+            "words": [
+                "cordial",
+                "accord",
+                "discord",
+                "concourse"
+            ]
+        },
+        {
+            "id": "2027-01-16-g4",
+            "type": "physical_trait",
+            "difficulty": "very_hard",
+            "title": "curved shapes",
+            "words": [
+                "arcuate",
+                "sinuous",
+                "bowed",
+                "crooked"
+            ]
+        }
+    ]
+}

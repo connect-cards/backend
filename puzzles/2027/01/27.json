@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-27",
+    "groups": [
+        {
+            "id": "2027-01-27-g1",
+            "type": "physical_trait",
+            "difficulty": "easy",
+            "title": "rough surfaces",
+            "words": [
+                "coarse",
+                "jagged",
+                "grainy",
+                "bristly"
+            ]
+        },
+        {
+            "id": "2027-01-27-g2",
+            "type": "etymological_relation",
+            "difficulty": "medium",
+            "title": "heart roots",
+            "words": [
+                "cordial",
+                "concord",
+                "discord",
+                "record"
+            ]
+        },
+        {
+            "id": "2027-01-27-g3",
+            "type": "semantic_field",
+            "difficulty": "hard",
+            "title": "harsh criticism",
+            "words": [
+                "censure",
+                "invective",
+                "diatribe",
+                "brocard"
+            ]
+        },
+        {
+            "id": "2027-01-27-g4",
+            "type": "sound_association",
+            "difficulty": "very_hard",
+            "title": "ending in x",
+            "words": [
+                "equinox",
+                "calyx",
+                "phoenix",
+                "silex"
+            ]
+        }
+    ]
+}

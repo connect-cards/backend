@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-17",
+    "groups": [
+        {
+            "id": "2027-01-17-g1",
+            "type": "semantic_field",
+            "difficulty": "easy",
+            "title": "winter weather",
+            "words": [
+                "sleet",
+                "slush",
+                "frost",
+                "thaw"
+            ]
+        },
+        {
+            "id": "2027-01-17-g2",
+            "type": "profession_domain",
+            "difficulty": "medium",
+            "title": "law practice",
+            "words": [
+                "tort",
+                "lien",
+                "deposition",
+                "statute"
+            ]
+        },
+        {
+            "id": "2027-01-17-g3",
+            "type": "physical_trait",
+            "difficulty": "hard",
+            "title": "bony",
+            "words": [
+                "gaunt",
+                "cadaverous",
+                "haggard",
+                "rawboned"
+            ]
+        },
+        {
+            "id": "2027-01-17-g4",
+            "type": "sound_association",
+            "difficulty": "very_hard",
+            "title": "harsh cries",
+            "words": [
+                "caw",
+                "croak",
+                "screech",
+                "skirl"
+            ]
+        }
+    ]
+}

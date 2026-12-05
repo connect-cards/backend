@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-01",
+    "groups": [
+        {
+            "id": "2027-01-01-g1",
+            "type": "synonym",
+            "difficulty": "easy",
+            "title": "brief pauses",
+            "words": [
+                "lull",
+                "respite",
+                "hiatus",
+                "letup"
+            ]
+        },
+        {
+            "id": "2027-01-01-g2",
+            "type": "morphological_family",
+            "difficulty": "medium",
+            "title": "carry forms",
+            "words": [
+                "ferry",
+                "confer",
+                "transfer",
+                "suffer"
+            ]
+        },
+        {
+            "id": "2027-01-01-g3",
+            "type": "sound_association",
+            "difficulty": "hard",
+            "title": "hissing sounds",
+            "words": [
+                "sibilant",
+                "susurrus",
+                "whisper",
+                "rustle"
+            ]
+        },
+        {
+            "id": "2027-01-01-g4",
+            "type": "informal_register",
+            "difficulty": "very_hard",
+            "title": "criticize bluntly",
+            "words": [
+                "slag",
+                "diss",
+                "trash",
+                "pan"
+            ]
+        }
+    ]
+}

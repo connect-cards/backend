@@ -3674,5 +3674,181 @@
                 "After molding, the mold will decurve slightly."
             ]
         }
+    ],
+    "divert": [
+        {
+            "part_of_speech": "verb",
+            "definition": "to change the direction of something or someone",
+            "synonyms": [
+                "redirect",
+                "turn",
+                "reroute",
+                "shift"
+            ],
+            "examples": [
+                "They diverted the river into a new channel.",
+                "The police diverted traffic away from the accident."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to stop focusing on one thing by doing something else",
+            "synonyms": [
+                "distract",
+                "distract from",
+                "occupy",
+                "draw away"
+            ],
+            "examples": [
+                "A short walk helped divert her thoughts from work.",
+                "Music can divert you from worries."
+            ]
+        }
+    ],
+    "downy": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "soft and covered with fine light hair or feathers",
+            "synonyms": [
+                "feathery",
+                "soft",
+                "woolly",
+                "fluffy"
+            ],
+            "examples": [
+                "A downy blanket warmed the baby.",
+                "The plant had downy leaves."
+            ]
+        }
+    ],
+    "dune": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a hill of sand moved by wind",
+            "synonyms": [
+                "sand hill",
+                "sand ridge"
+            ],
+            "examples": [
+                "The car couldn’t drive over the soft dunes.",
+                "We walked across the dunes at sunset."
+            ]
+        }
+    ],
+    "driftwood": [
+        {
+            "part_of_speech": "noun",
+            "definition": "wood carried by waves or rivers and left on the shore",
+            "synonyms": [
+                "washed-up wood",
+                "waterborne wood"
+            ],
+            "examples": [
+                "We found driftwood along the beach after the storm.",
+                "Driftwood makes a natural decoration."
+            ]
+        }
+    ],
+    "dock": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a structure at the shore where ships can load or unload, or be kept",
+            "synonyms": [
+                "wharf",
+                "harbor area",
+                "pier"
+            ],
+            "examples": [
+                "The cargo was moved from the dock to the trucks.",
+                "They waited on the dock for the ferry."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to bring a ship to a dock",
+            "synonyms": [
+                "moor",
+                "berth",
+                "dock at"
+            ],
+            "examples": [
+                "The captain docked the ship after sunset.",
+                "We watched as the boat docked at the pier."
+            ]
+        }
+    ],
+    "dreck": [
+        {
+            "part_of_speech": "noun",
+            "definition": "trash or worthless material, used informally and sometimes strongly",
+            "synonyms": [
+                "junk",
+                "trash",
+                "rubbish",
+                "garbage"
+            ],
+            "examples": [
+                "The alley was full of dreck after the party.",
+                "Don’t keep that dreck in the closet."
+            ]
+        }
+    ],
+    "dale": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a valley, especially in the countryside",
+            "synonyms": [
+                "valley",
+                "dell"
+            ],
+            "examples": [
+                "The road runs through a green dale.",
+                "They visited a peaceful dale in the mountains."
+            ]
+        }
+    ],
+    "drifter": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a person who moves from place to place without a permanent home or clear plan",
+            "synonyms": [
+                "wanderer",
+                "hitchhiker",
+                "tramp",
+                "wanderer"
+            ],
+            "examples": [
+                "A drifter slept near the station for a few nights.",
+                "He lived as a drifter before finding a job."
+            ]
+        }
+    ],
+    "dentate": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "having tooth-like points along the edges, especially in botany",
+            "synonyms": [
+                "toothed",
+                "spiky-edged"
+            ],
+            "examples": [
+                "The leaves are dentate along the margins.",
+                "Dentate edges can help identify certain plants."
+            ]
+        }
+    ],
+    "denticle": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a small tooth-like projection, especially on a surface such as a leaf or fish skin",
+            "synonyms": [
+                "small tooth",
+                "toothlet"
+            ],
+            "examples": [
+                "The fish has denticles along its skin.",
+                "In the diagram, the denticles cover the edge."
+            ]
+        }
     ]
 }

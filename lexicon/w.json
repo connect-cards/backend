@@ -1957,5 +1957,49 @@
                 "He became a widower after losing his wife."
             ]
         }
+    ],
+    "welkin": [
+        {
+            "part_of_speech": "noun",
+            "definition": "the sky, used in a poetic or old-fashioned way",
+            "synonyms": [
+                "sky",
+                "heavens"
+            ],
+            "examples": [
+                "The children watched the clouds move across the welkin.",
+                "Poets often use welkin to refer to the sky."
+            ]
+        }
+    ],
+    "wherefore": [
+        {
+            "part_of_speech": "adverb",
+            "definition": "for what reason, used in formal or old-fashioned speech",
+            "synonyms": [
+                "why",
+                "for what reason",
+                "to what end"
+            ],
+            "examples": [
+                "Wherefore did you decide to leave early?",
+                "She asked wherefore the meeting was canceled."
+            ]
+        }
+    ],
+    "wharf": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a platform or dock along the shore where ships can load and unload",
+            "synonyms": [
+                "dock",
+                "pier",
+                "harbor platform"
+            ],
+            "examples": [
+                "The fishermen returned to the wharf early.",
+                "Cargo trucks waited near the wharf."
+            ]
+        }
     ]
 }

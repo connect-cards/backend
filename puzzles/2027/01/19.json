@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-19",
+    "groups": [
+        {
+            "id": "2027-01-19-g1",
+            "type": "emotional_tone",
+            "difficulty": "easy",
+            "title": "nervousness",
+            "words": [
+                "jitters",
+                "unease",
+                "dread",
+                "trepidation"
+            ]
+        },
+        {
+            "id": "2027-01-19-g2",
+            "type": "informal_register",
+            "difficulty": "medium",
+            "title": "worthless stuff",
+            "words": [
+                "junk",
+                "trash",
+                "rubbish",
+                "dreck"
+            ]
+        },
+        {
+            "id": "2027-01-19-g3",
+            "type": "physical_trait",
+            "difficulty": "hard",
+            "title": "hairless",
+            "words": [
+                "bald",
+                "shaven",
+                "glabrous",
+                "beardless"
+            ]
+        },
+        {
+            "id": "2027-01-19-g4",
+            "type": "morphological_family",
+            "difficulty": "very_hard",
+            "title": "bearing fore",
+            "words": [
+                "forearm",
+                "forebear",
+                "forebode",
+                "foreword"
+            ]
+        }
+    ]
+}

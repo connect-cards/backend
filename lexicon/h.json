@@ -1626,5 +1626,216 @@
                 "Her husky voice made it hard to hear the words clearly."
             ]
         }
+    ],
+    "hiatus": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a break in continuity in an activity, event, or process",
+            "synonyms": [
+                "break",
+                "pause",
+                "interruption",
+                "gap"
+            ],
+            "examples": [
+                "There was a long hiatus between the first and second seasons.",
+                "The hiatus allowed the team to rest and reorganize."
+            ]
+        }
+    ],
+    "heavens": [
+        {
+            "part_of_speech": "noun",
+            "definition": "the sky or the place where people believe stars and heaven are",
+            "synonyms": [
+                "sky",
+                "firmament",
+                "heaven"
+            ],
+            "examples": [
+                "The heavens cleared after the storm.",
+                "They looked up at the heavens during the night walk."
+            ]
+        }
+    ],
+    "haughty": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "proud and rude because you think you are better than others",
+            "synonyms": [
+                "proud",
+                "arrogant",
+                "standoffish",
+                "conceited"
+            ],
+            "examples": [
+                "She spoke in a haughty tone during the meeting.",
+                "He became haughty after getting promoted."
+            ]
+        }
+    ],
+    "hive": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a place where bees live, usually a box for beekeeping or the natural home of bees",
+            "synonyms": [
+                "beehive",
+                "bee nest"
+            ],
+            "examples": [
+                "The hive was full of activity.",
+                "A worker bee defended the hive."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a large number of people doing things very actively",
+            "synonyms": [
+                "busy place",
+                "activity center"
+            ],
+            "examples": [
+                "The kitchen became a hive of activity before the event.",
+                "Her office is a hive during deadlines."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to gather in large numbers or to produce a busy, active atmosphere",
+            "synonyms": [
+                "swarm",
+                "cluster",
+                "gather"
+            ],
+            "examples": [
+                "People began to hive around the entrance.",
+                "The hall hived with customers before opening."
+            ]
+        }
+    ],
+    "heel": [
+        {
+            "part_of_speech": "noun",
+            "definition": "the back part of the foot, where the weight is taken when walking",
+            "synonyms": [
+                "back of foot",
+                "foot’s back"
+            ],
+            "examples": [
+                "Her heel hurt after the long walk.",
+                "He wore shoes with a high heel."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to follow closely behind someone or something, often to train an animal or dog",
+            "synonyms": [
+                "follow",
+                "stay close",
+                "trail"
+            ],
+            "examples": [
+                "The dog learned to heel beside her.",
+                "He told the dog to heel during the walk."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to cause a boat or ship to lean to one side",
+            "synonyms": [
+                "tilt",
+                "lean"
+            ],
+            "examples": [
+                "The strong wind made the boat heel to the left."
+            ]
+        }
+    ],
+    "hardship": [
+        {
+            "part_of_speech": "noun",
+            "definition": "serious difficulty or suffering, often over a long time",
+            "synonyms": [
+                "suffering",
+                "difficulty",
+                "adversity",
+                "toughness"
+            ],
+            "examples": [
+                "The family faced hardship after losing their job.",
+                "War brought hardship to the whole region."
+            ]
+        }
+    ],
+    "habit": [
+        {
+            "part_of_speech": "noun",
+            "definition": "something you do regularly, often without thinking",
+            "synonyms": [
+                "custom",
+                "routine",
+                "practice",
+                "way"
+            ],
+            "examples": [
+                "Waking up early is a good habit.",
+                "She has a habit of checking her phone every hour."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "clothing worn by members of a religious group, especially monks or nuns",
+            "synonyms": [
+                "religious dress",
+                "clothing"
+            ],
+            "examples": [
+                "He wore a habit while living in the monastery.",
+                "The nun’s habit was dark and simple."
+            ]
+        }
+    ],
+    "heave": [
+        {
+            "part_of_speech": "verb",
+            "definition": "to lift or move something with effort",
+            "synonyms": [
+                "lift",
+                "haul",
+                "throw",
+                "drag"
+            ],
+            "examples": [
+                "They heaved the heavy box onto the truck.",
+                "She heaved herself out of bed."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to rise and fall, often of a ship or the sea",
+            "synonyms": [
+                "rise",
+                "roll",
+                "rock",
+                "swell"
+            ],
+            "examples": [
+                "The boat heaved in the rough water.",
+                "The waves heaved under the storm."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a strong push or effort, especially in lifting",
+            "synonyms": [
+                "lift",
+                "effort",
+                "push"
+            ],
+            "examples": [
+                "One heave was enough to move the stone.",
+                "With a final heave, the door opened."
+            ]
+        }
     ]
 }

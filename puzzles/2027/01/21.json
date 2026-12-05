@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-21",
+    "groups": [
+        {
+            "id": "2027-01-21-g1",
+            "type": "etymological_relation",
+            "difficulty": "easy",
+            "title": "lead metals",
+            "words": [
+                "iron",
+                "lead",
+                "tin",
+                "zinc"
+            ]
+        },
+        {
+            "id": "2027-01-21-g2",
+            "type": "semantic_field",
+            "difficulty": "medium",
+            "title": "speech faults",
+            "words": [
+                "lisp",
+                "drawl",
+                "stammer",
+                "twang"
+            ]
+        },
+        {
+            "id": "2027-01-21-g3",
+            "type": "thematic_association",
+            "difficulty": "hard",
+            "title": "monastic garments",
+            "words": [
+                "cassock",
+                "cowl",
+                "habit",
+                "tonsure"
+            ]
+        },
+        {
+            "id": "2027-01-21-g4",
+            "type": "sound_association",
+            "difficulty": "very_hard",
+            "title": "soft murmurs",
+            "words": [
+                "susurrus",
+                "whisper",
+                "rustle",
+                "murmur"
+            ]
+        }
+    ]
+}

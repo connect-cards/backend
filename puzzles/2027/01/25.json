@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-25",
+    "groups": [
+        {
+            "id": "2027-01-25-g1",
+            "type": "sound_association",
+            "difficulty": "easy",
+            "title": "nasal sounds",
+            "words": [
+                "snore",
+                "sniff",
+                "snort",
+                "sneeze"
+            ]
+        },
+        {
+            "id": "2027-01-25-g2",
+            "type": "morphological_family",
+            "difficulty": "medium",
+            "title": "with under",
+            "words": [
+                "undergo",
+                "underpin",
+                "underwrite",
+                "undercut"
+            ]
+        },
+        {
+            "id": "2027-01-25-g3",
+            "type": "informal_register",
+            "difficulty": "hard",
+            "title": "idle loafers",
+            "words": [
+                "slacker",
+                "laggard",
+                "lounger",
+                "drifter"
+            ]
+        },
+        {
+            "id": "2027-01-25-g4",
+            "type": "profession_domain",
+            "difficulty": "very_hard",
+            "title": "bookmaking",
+            "words": [
+                "odds",
+                "stake",
+                "parlay",
+                "vig"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-09",
+    "groups": [
+        {
+            "id": "2027-01-09-g1",
+            "type": "thematic_association",
+            "difficulty": "easy",
+            "title": "seaside finds",
+            "words": [
+                "shell",
+                "driftwood",
+                "kelp",
+                "pebble"
+            ]
+        },
+        {
+            "id": "2027-01-09-g2",
+            "type": "physical_trait",
+            "difficulty": "medium",
+            "title": "rough textures",
+            "words": [
+                "coarse",
+                "gritty",
+                "rugose",
+                "bristly"
+            ]
+        },
+        {
+            "id": "2027-01-09-g3",
+            "type": "emotional_tone",
+            "difficulty": "hard",
+            "title": "gloomy moods",
+            "words": [
+                "morose",
+                "sullen",
+                "dour",
+                "lugubrious"
+            ]
+        },
+        {
+            "id": "2027-01-09-g4",
+            "type": "profession_domain",
+            "difficulty": "very_hard",
+            "title": "printer's marks",
+            "words": [
+                "serif",
+                "ligature",
+                "kerning",
+                "leading"
+            ]
+        }
+    ]
+}

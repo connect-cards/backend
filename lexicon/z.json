@@ -58,5 +58,18 @@
                 "In rhetoric, zeugma can link different actions with one verb."
             ]
         }
+    ],
+    "zinc": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a chemical element, a metal used especially to protect steel from rust and to make some alloys",
+            "synonyms": [
+                "zn"
+            ],
+            "examples": [
+                "Zinc helps prevent corrosion on metal surfaces.",
+                "The supplement contains zinc."
+            ]
+        }
     ]
 }

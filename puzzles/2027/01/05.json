@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-05",
+    "groups": [
+        {
+            "id": "2027-01-05-g1",
+            "type": "morphological_family",
+            "difficulty": "easy",
+            "title": "carry forms",
+            "words": [
+                "bear",
+                "bore",
+                "borne",
+                "bearing"
+            ]
+        },
+        {
+            "id": "2027-01-05-g2",
+            "type": "literary_register",
+            "difficulty": "medium",
+            "title": "oldtime adverbs",
+            "words": [
+                "hence",
+                "thence",
+                "whence",
+                "wherefore"
+            ]
+        },
+        {
+            "id": "2027-01-05-g3",
+            "type": "physical_trait",
+            "difficulty": "hard",
+            "title": "surface textures",
+            "words": [
+                "gritty",
+                "sleek",
+                "downy",
+                "gnarled"
+            ]
+        },
+        {
+            "id": "2027-01-05-g4",
+            "type": "semantic_field",
+            "difficulty": "very_hard",
+            "title": "speech faults",
+            "words": [
+                "lisp",
+                "drawl",
+                "stammer",
+                "burr"
+            ]
+        }
+    ]
+}

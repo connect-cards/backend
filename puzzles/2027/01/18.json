@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-18",
+    "groups": [
+        {
+            "id": "2027-01-18-g1",
+            "type": "semantic_field",
+            "difficulty": "easy",
+            "title": "book parts",
+            "words": [
+                "preface",
+                "appendix",
+                "index",
+                "chapter"
+            ]
+        },
+        {
+            "id": "2027-01-18-g2",
+            "type": "synonym",
+            "difficulty": "medium",
+            "title": "ridicule",
+            "words": [
+                "taunt",
+                "mock",
+                "jeer",
+                "deride"
+            ]
+        },
+        {
+            "id": "2027-01-18-g3",
+            "type": "emotional_tone",
+            "difficulty": "hard",
+            "title": "gloomy mood",
+            "words": [
+                "morose",
+                "dour",
+                "sullen",
+                "saturnine"
+            ]
+        },
+        {
+            "id": "2027-01-18-g4",
+            "type": "informal_register",
+            "difficulty": "very_hard",
+            "title": "money slang",
+            "words": [
+                "scrip",
+                "gelt",
+                "wonga",
+                "brass"
+            ]
+        }
+    ]
+}
