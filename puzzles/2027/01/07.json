@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-07",
+    "groups": [
+        {
+            "id": "2027-01-07-g1",
+            "type": "informal_register",
+            "difficulty": "easy",
+            "title": "dismissive insults",
+            "words": [
+                "twit",
+                "twerp",
+                "bozo",
+                "wally"
+            ]
+        },
+        {
+            "id": "2027-01-07-g2",
+            "type": "semantic_field",
+            "difficulty": "medium",
+            "title": "book parts",
+            "words": [
+                "preface",
+                "appendix",
+                "glossary",
+                "colophon"
+            ]
+        },
+        {
+            "id": "2027-01-07-g3",
+            "type": "thematic_association",
+            "difficulty": "hard",
+            "title": "funeral imagery",
+            "words": [
+                "bier",
+                "urn",
+                "shroud",
+                "dirge"
+            ]
+        },
+        {
+            "id": "2027-01-07-g4",
+            "type": "synonym",
+            "difficulty": "very_hard",
+            "title": "miserly",
+            "words": [
+                "niggardly",
+                "penurious",
+                "stingy",
+                "parsimonious"
+            ]
+        }
+    ]
+}

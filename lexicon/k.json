@@ -566,5 +566,47 @@
                 "I didn’t expect such a knowing comment from him."
             ]
         }
+    ],
+    "kelp": [
+        {
+            "part_of_speech": "noun",
+            "definition": "large brown seaweed that grows in the ocean",
+            "synonyms": [
+                "seaweed",
+                "marine algae"
+            ],
+            "examples": [
+                "Kelp forests provide shelter for many fish.",
+                "The tide left kelp near the rocks."
+            ]
+        }
+    ],
+    "kinship": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a relationship between family members or people who share a close connection",
+            "synonyms": [
+                "relationship",
+                "family ties",
+                "connection"
+            ],
+            "examples": [
+                "Their kinship is through their grandmother.",
+                "The program helps create kinship among volunteers."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a feeling of shared support or common ties",
+            "synonyms": [
+                "affinity",
+                "closeness",
+                "bond"
+            ],
+            "examples": [
+                "There was a sense of kinship among the team members.",
+                "She felt kinship with people who loved the same music."
+            ]
+        }
     ]
 }

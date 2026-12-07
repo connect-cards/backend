@@ -898,5 +898,52 @@
                 "People described hearing a ululating sound in the distance."
             ]
         }
+    ],
+    "undergo": [
+        {
+            "part_of_speech": "verb",
+            "definition": "to experience an event, process, or change",
+            "synonyms": [
+                "experience",
+                "go through",
+                "face",
+                "undergoe"
+            ],
+            "examples": [
+                "The building will undergo repairs next month.",
+                "She underwent training before starting the job."
+            ]
+        }
+    ],
+    "underpin": [
+        {
+            "part_of_speech": "verb",
+            "definition": "to support something and form a solid base for it",
+            "synonyms": [
+                "support",
+                "reinforce",
+                "strengthen",
+                "underlie"
+            ],
+            "examples": [
+                "The evidence underpins the theory.",
+                "Good communication underpins a strong team."
+            ]
+        }
+    ],
+    "underwrite": [
+        {
+            "part_of_speech": "verb",
+            "definition": "to agree to pay for losses or risks if something fails",
+            "synonyms": [
+                "insure",
+                "guarantee",
+                "cover"
+            ],
+            "examples": [
+                "The bank underwrote part of the project’s risk.",
+                "The company will underwrite the insurance policy."
+            ]
+        }
     ]
 }

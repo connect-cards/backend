@@ -6823,5 +6823,323 @@
                 "They heard birds singing in the copse."
             ]
         }
+    ],
+    "crinkled": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "having small folds or wrinkles",
+            "synonyms": [
+                "wrinkled",
+                "creased",
+                "wrinkly",
+                "rumpled"
+            ],
+            "examples": [
+                "The paper was crinkled from being folded too many times.",
+                "His jeans looked crinkled after a long trip."
+            ]
+        }
+    ],
+    "corrugated": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "having a surface with ridges and grooves, often used for packaging or roofing",
+            "synonyms": [
+                "ribbed",
+                "ridged",
+                "fluted",
+                "grooved"
+            ],
+            "examples": [
+                "The box was made of corrugated cardboard.",
+                "The roof panels were corrugated to strengthen them."
+            ]
+        }
+    ],
+    "contorted": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "twisted out of normal shape or position",
+            "synonyms": [
+                "twisted",
+                "distorted",
+                "warped",
+                "jumbled"
+            ],
+            "examples": [
+                "His contorted face showed pain.",
+                "The metal bent into a contorted shape."
+            ]
+        }
+    ],
+    "comb": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a tool with a series of narrow teeth used for grooming hair",
+            "synonyms": [
+                "hairbrush",
+                "grooming tool"
+            ],
+            "examples": [
+                "She used a comb to straighten her hair.",
+                "The comb was in her bag."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a honeycomb structure made by bees",
+            "synonyms": [
+                "honeycomb",
+                "bee comb"
+            ],
+            "examples": [
+                "Bees store honey in the comb.",
+                "The beekeeper checked the comb for eggs."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to pull a comb through hair to remove tangles or arrange it",
+            "synonyms": [
+                "groom",
+                "brush",
+                "straighten"
+            ],
+            "examples": [
+                "Please comb your hair before school.",
+                "He combed through his beard carefully."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to spread or arrange something as if using a comb",
+            "synonyms": [
+                "arrange",
+                "spread",
+                "set out"
+            ],
+            "examples": [
+                "The waves combed the sand near the shore.",
+                "The wind combed the field."
+            ]
+        }
+    ],
+    "cross": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "angry or annoyed",
+            "synonyms": [
+                "angry",
+                "irritated",
+                "annoyed",
+                "mad"
+            ],
+            "examples": [
+                "She was cross about the delay.",
+                "Don’t get cross with him for asking questions."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to go or move from one side to another",
+            "synonyms": [
+                "traverse",
+                "go across",
+                "move across"
+            ],
+            "examples": [
+                "We crossed the river using a small bridge.",
+                "She crossed the street carefully."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a shape with two lines crossing, used as a religious symbol",
+            "synonyms": [
+                "crucifix",
+                "cross symbol"
+            ],
+            "examples": [
+                "He wore a cross on a chain.",
+                "The wall has a painted cross."
+            ]
+        }
+    ],
+    "concours": [
+        {
+            "part_of_speech": "noun",
+            "definition": "an official event where people compete, often to display or judge cars, products, or performances",
+            "synonyms": [
+                "competition",
+                "contest",
+                "tournament"
+            ],
+            "examples": [
+                "The concours attracted hundreds of cars.",
+                "They entered the concours to win a prize."
+            ]
+        }
+    ],
+    "courtship": [
+        {
+            "part_of_speech": "noun",
+            "definition": "the time and activities when two people develop a romantic relationship",
+            "synonyms": [
+                "dating",
+                "romance",
+                "wooing",
+                "pursuit"
+            ],
+            "examples": [
+                "Their courtship lasted for several months.",
+                "The book describes courtship in the early 1900s."
+            ]
+        }
+    ],
+    "chapped": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "having rough, cracked skin, often from cold weather or dryness",
+            "synonyms": [
+                "cracked",
+                "rough",
+                "irritated",
+                "broken skin"
+            ],
+            "examples": [
+                "Her lips were chapped after skiing in winter.",
+                "The cold air made my hands chapped."
+            ]
+        }
+    ],
+    "cassock": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a long piece of clothing worn by some christian clergy",
+            "synonyms": [
+                "robe",
+                "clerical garment"
+            ],
+            "examples": [
+                "The priest wore a cassock during the service.",
+                "In the photo, the choir leader is in a cassock."
+            ]
+        }
+    ],
+    "callous": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "unkind and not showing concern for other people’s feelings",
+            "synonyms": [
+                "cruel",
+                "heartless",
+                "insensitive",
+                "unsympathetic"
+            ],
+            "examples": [
+                "It was callous of him to ignore her request for help.",
+                "He made a callous remark about her illness."
+            ]
+        },
+        {
+            "part_of_speech": "adjective",
+            "definition": "thick and rough, especially skin that has become hard from pressure",
+            "synonyms": [
+                "thick",
+                "hard",
+                "thick-skinned"
+            ],
+            "examples": [
+                "After the long hike, his heels were callous.",
+                "The callous on his foot made walking painful."
+            ]
+        }
+    ],
+    "capture": [
+        {
+            "part_of_speech": "verb",
+            "definition": "to catch and hold something or someone",
+            "synonyms": [
+                "catch",
+                "seize",
+                "hold",
+                "take"
+            ],
+            "examples": [
+                "The trap was designed to capture small animals.",
+                "The police captured the suspect after a chase."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to successfully get or reproduce something such as an image, idea, or mood",
+            "synonyms": [
+                "record",
+                "show",
+                "portray",
+                "catch"
+            ],
+            "examples": [
+                "The photographer captured the city at dawn.",
+                "Her speech captured the audience’s attention."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "the act of capturing something or someone",
+            "synonyms": [
+                "seizure",
+                "capture operation",
+                "taking"
+            ],
+            "examples": [
+                "The capture happened after hours of searching.",
+                "The capture of the bird was quick and safe."
+            ]
+        }
+    ],
+    "combe": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a small valley, especially in some parts of the united kingdom",
+            "synonyms": [
+                "valley",
+                "ravine"
+            ],
+            "examples": [
+                "We walked along the combe after lunch.",
+                "The village sits at the edge of the combe."
+            ]
+        }
+    ],
+    "contort": [
+        {
+            "part_of_speech": "verb",
+            "definition": "to twist into an awkward or twisted position",
+            "synonyms": [
+                "twist",
+                "distort",
+                "writhe",
+                "contort oneself"
+            ],
+            "examples": [
+                "He contorted his body to fit through the small space.",
+                "The pain made her contort her face."
+            ]
+        }
+    ],
+    "calyx": [
+        {
+            "part_of_speech": "noun",
+            "definition": "the outer part of a flower made of sepals that usually protect the bud",
+            "synonyms": [
+                "sepals",
+                "flower outer covering"
+            ],
+            "examples": [
+                "The calyx becomes visible as the flower opens.",
+                "You can see the calyx at the base of the petals."
+            ]
+        }
     ]
 }

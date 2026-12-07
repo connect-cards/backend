@@ -4333,5 +4333,206 @@
                 "She postured like she was ready to argue."
             ]
         }
+    ],
+    "pryer": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a person who tries to find out private information by looking or asking secretly",
+            "synonyms": [
+                "snoop",
+                "intruder",
+                "spy",
+                "praiser"
+            ],
+            "examples": [
+                "A pryer opened drawers in the hallway.",
+                "The pryer was told not to ask personal questions."
+            ]
+        }
+    ],
+    "phoneme": [
+        {
+            "part_of_speech": "noun",
+            "definition": "the smallest unit of sound in a language that can change meaning",
+            "synonyms": [
+                "sound unit"
+            ],
+            "examples": [
+                "The phoneme /p/ and /b/ can distinguish words in English.",
+                "In class, she learned how phonemes work in pronunciation."
+            ]
+        }
+    ],
+    "port": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a town or city where ships load and unload goods or passengers",
+            "synonyms": [
+                "harbor",
+                "harbour",
+                "seaport",
+                "dock"
+            ],
+            "examples": [
+                "The ship arrived at the port before the storm.",
+                "They export cars through a major port on the coast."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "the left side of a ship when facing forward",
+            "synonyms": [
+                "left side"
+            ],
+            "examples": [
+                "The boats moved to port to avoid the rocks.",
+                "He shouted instructions to the crew on port."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to carry or move a boat or vehicle into a port",
+            "synonyms": [
+                "dock",
+                "harbor",
+                "bring in"
+            ],
+            "examples": [
+                "The captain ported the ship after repairs.",
+                "They ported the yacht early to wait for better weather."
+            ]
+        }
+    ],
+    "pitch": [
+        {
+            "part_of_speech": "noun",
+            "definition": "the height or level of a sound, such as a musical note",
+            "synonyms": [
+                "tone",
+                "frequency",
+                "sound level"
+            ],
+            "examples": [
+                "The singer changed the pitch of her voice.",
+                "His alarm has a high pitch."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "the way something is aimed or directed, especially a throw",
+            "synonyms": [
+                "aim",
+                "direction",
+                "throwing angle"
+            ],
+            "examples": [
+                "The pitcher threw a fast pitch.",
+                "She adjusted her pitch before the next try."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a level area of ground for sports, especially football or cricket",
+            "synonyms": [
+                "playing field",
+                "field"
+            ],
+            "examples": [
+                "The game was moved to a different pitch.",
+                "The players gathered on the pitch."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a roof covering made of black sticky material, used historically",
+            "synonyms": [
+                "roofing tar"
+            ],
+            "examples": [
+                "The workers spread pitch on the roof."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to throw something forward or upward",
+            "synonyms": [
+                "throw",
+                "toss",
+                "hurl"
+            ],
+            "examples": [
+                "He pitched the ball to the catcher.",
+                "They pitched stones into the river."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to plan and propose a plan or idea, especially in business",
+            "synonyms": [
+                "present",
+                "propose",
+                "sell"
+            ],
+            "examples": [
+                "She pitched her proposal to the manager.",
+                "They pitched a new marketing strategy."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to incline or slope upward or downward",
+            "synonyms": [
+                "tilt",
+                "slope",
+                "lean"
+            ],
+            "examples": [
+                "The plane pitched downward.",
+                "The car pitched forward on the brakes."
+            ]
+        }
+    ],
+    "precept": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a rule or principle that guides behavior",
+            "synonyms": [
+                "rule",
+                "principle",
+                "guideline",
+                "tenet"
+            ],
+            "examples": [
+                "Kindness is one precept of the program.",
+                "The teacher explained the key precepts for studying."
+            ]
+        }
+    ],
+    "parlay": [
+        {
+            "part_of_speech": "verb",
+            "definition": "to combine multiple bets into one bet, where the payout depends on all results",
+            "synonyms": [
+                "combine bets",
+                "make a combo bet"
+            ],
+            "examples": [
+                "He parlayed three games into one bet.",
+                "You can parlay smaller bets to increase the potential payout."
+            ]
+        }
+    ],
+    "phoenix": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a mythical bird said to rise from its ashes after death, symbolizing rebirth",
+            "synonyms": [
+                "mythical bird"
+            ],
+            "examples": [
+                "The story uses the phoenix to represent renewal.",
+                "In the legend, the phoenix is reborn each time it dies."
+            ]
+        }
     ]
 }

@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-02",
+    "groups": [
+        {
+            "id": "2027-01-02-g1",
+            "type": "literary_register",
+            "difficulty": "easy",
+            "title": "poetic dawn",
+            "words": [
+                "morn",
+                "daybreak",
+                "sunrise",
+                "aurora"
+            ]
+        },
+        {
+            "id": "2027-01-02-g2",
+            "type": "synonym",
+            "difficulty": "medium",
+            "title": "stinginess",
+            "words": [
+                "parsimony",
+                "frugality",
+                "niggardliness",
+                "thrift"
+            ]
+        },
+        {
+            "id": "2027-01-02-g3",
+            "type": "morphological_family",
+            "difficulty": "hard",
+            "title": "turn forms",
+            "words": [
+                "divert",
+                "verso",
+                "averse",
+                "obverse"
+            ]
+        },
+        {
+            "id": "2027-01-02-g4",
+            "type": "sound_association",
+            "difficulty": "very_hard",
+            "title": "harsh cries",
+            "words": [
+                "screech",
+                "skirl",
+                "squawk",
+                "shriek"
+            ]
+        }
+    ]
+}

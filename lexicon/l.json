@@ -2088,5 +2088,194 @@
                 "She looked legless from lack of sleep."
             ]
         }
+    ],
+    "letup": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a reduction in the intensity of something, especially a problem or effort",
+            "synonyms": [
+                "easing",
+                "pause",
+                "relief",
+                "abating"
+            ],
+            "examples": [
+                "There was no letup in the rain.",
+                "She felt a brief letup in stress after the meeting."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a pause or period when something becomes less active",
+            "synonyms": [
+                "pause",
+                "break",
+                "intermission"
+            ],
+            "examples": [
+                "After midnight, there was a letup in traffic.",
+                "The game slowed down after a brief letup."
+            ]
+        }
+    ],
+    "lexicon": [
+        {
+            "part_of_speech": "noun",
+            "definition": "all the words and word forms used in a language, or in a specific subject",
+            "synonyms": [
+                "vocabulary",
+                "word list",
+                "word bank"
+            ],
+            "examples": [
+                "The book explains the lexicon of the topic.",
+                "Children build their lexicon as they learn new words."
+            ]
+        }
+    ],
+    "lassitude": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a feeling of tiredness and lack of energy",
+            "synonyms": [
+                "fatigue",
+                "weariness",
+                "dullness",
+                "tiredness"
+            ],
+            "examples": [
+                "Travel left him with lassitude for days.",
+                "She struggled with lassitude after working late."
+            ]
+        }
+    ],
+    "leathery": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "having a tough, thick texture like leather",
+            "synonyms": [
+                "tough",
+                "thick",
+                "rubbery",
+                "elastic"
+            ],
+            "examples": [
+                "The fruit had leathery skin.",
+                "His hands felt leathery from working outdoors."
+            ]
+        }
+    ],
+    "litotes": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a figure of speech that expresses a meaning by using a negative statement to suggest a positive one",
+            "synonyms": [
+                "understatement",
+                "understatement device"
+            ],
+            "examples": [
+                "In the sentence, litotes creates emphasis by saying not too much.",
+                "The author used litotes to sound polite."
+            ]
+        }
+    ],
+    "lead": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a soft heavy metal, commonly used in batteries and radiation shielding",
+            "synonyms": [
+                "pb"
+            ],
+            "examples": [
+                "Lead is toxic, so it must be handled carefully.",
+                "The old pipes were made of lead."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a position of being in front of others in a race or competition",
+            "synonyms": [
+                "advantage",
+                "front",
+                "first place"
+            ],
+            "examples": [
+                "She took the lead at the start.",
+                "The team lost its lead in the final minutes."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to guide someone or something to a place or toward an action",
+            "synonyms": [
+                "guide",
+                "direct",
+                "take",
+                "bring"
+            ],
+            "examples": [
+                "This road leads to the museum.",
+                "The map led us to the hotel."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to cause something to happen or result in something",
+            "synonyms": [
+                "cause",
+                "result in",
+                "bring about",
+                "produce"
+            ],
+            "examples": [
+                "Poor planning led to delays.",
+                "The noise led him to leave early."
+            ]
+        }
+    ],
+    "laggard": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a person or thing that moves or works more slowly than others",
+            "synonyms": [
+                "slowpoke",
+                "latecomer",
+                "slacker",
+                "behindhand"
+            ],
+            "examples": [
+                "He became a laggard in the race and fell behind.",
+                "The laggard in the group finished last."
+            ]
+        }
+    ],
+    "lounger": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a person who rests and relaxes for long periods, sometimes without doing much",
+            "synonyms": [
+                "idler",
+                "drifter",
+                "resting person"
+            ],
+            "examples": [
+                "The café was full of lounger-style customers.",
+                "He’s a lounger who prefers staying home."
+            ]
+        }
+    ],
+    "lacustrine": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "related to lakes, especially in geology or environmental science",
+            "synonyms": [
+                "lake-related",
+                "of lakes"
+            ],
+            "examples": [
+                "The study focused on lacustrine sediments.",
+                "Lacustrine environments are often calm and sheltered."
+            ]
+        }
     ]
 }

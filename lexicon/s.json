@@ -8075,6 +8075,611 @@
             ]
         }
     ],
+    "sky": [
+        {
+            "part_of_speech": "noun",
+            "definition": "the area above the earth that we see weather and clouds in",
+            "synonyms": [
+                "heavens",
+                "firmament"
+            ],
+            "examples": [
+                "A rainbow appeared in the sky after the rain.",
+                "Clouds covered the sky all morning."
+            ]
+        }
+    ],
+    "stingy": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "unwilling to give or spend, especially money",
+            "synonyms": [
+                "cheap",
+                "miserly",
+                "parsimonious",
+                "tight-fisted"
+            ],
+            "examples": [
+                "He was stingy with tips, even when the service was good.",
+                "Don’t be stingy with your time; help when you can."
+            ]
+        }
+    ],
+    "snoop": [
+        {
+            "part_of_speech": "verb",
+            "definition": "to look at or search something secretly to find out information",
+            "synonyms": [
+                "spy",
+                "peek",
+                "pry",
+                "intrude"
+            ],
+            "examples": [
+                "He tried to snoop through her bag when she stepped away.",
+                "The reporter snooped around the office for details."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a person who looks into others’ private matters without permission",
+            "synonyms": [
+                "spy",
+                "pryer",
+                "intruder",
+                "eavesdropper"
+            ],
+            "examples": [
+                "The snoop was warned to stop following people.",
+                "She asked the snoop to leave her home."
+            ]
+        }
+    ],
+    "shell": [
+        {
+            "part_of_speech": "noun",
+            "definition": "the hard outer covering of many animals, or the covering of a seed or nut",
+            "synonyms": [
+                "seed case",
+                "outer shell"
+            ],
+            "examples": [
+                "The shell of the turtle is strong.",
+                "We collected empty shells on the beach."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a protective case for a device, container, or object",
+            "synonyms": [
+                "cover",
+                "case",
+                "housing"
+            ],
+            "examples": [
+                "The phone has a tough shell to prevent scratches.",
+                "A plastic shell protects the egg during shipping."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a structure like a bowl that encloses something",
+            "synonyms": [
+                "cup",
+                "casing"
+            ],
+            "examples": [
+                "The dish has a shell shape around the filling.",
+                "The new design uses a lightweight shell."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to remove the outer covering from food such as nuts or eggs",
+            "synonyms": [
+                "peel",
+                "husk",
+                "remove the shell"
+            ],
+            "examples": [
+                "Please shell the shrimp before cooking.",
+                "She shelled the peanuts for the recipe."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to attack or damage using shells in warfare",
+            "synonyms": [
+                "bombard",
+                "shelling"
+            ],
+            "examples": [
+                "The town was shelled overnight.",
+                "They sheltered because they expected shells."
+            ]
+        }
+    ],
+    "sniffy": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "acting as if you are better than others in a slightly rude way",
+            "synonyms": [
+                "snobbish",
+                "condescending",
+                "superior",
+                "uppity"
+            ],
+            "examples": [
+                "Don’t be so sniffy about people who are new to the job.",
+                "She made a sniffy comment when he asked a basic question."
+            ]
+        }
+    ],
+    "syntax": [
+        {
+            "part_of_speech": "noun",
+            "definition": "the rules for how words are arranged to form sentences",
+            "synonyms": [
+                "sentence structure",
+                "grammar",
+                "word order"
+            ],
+            "examples": [
+                "We studied syntax to understand why the sentence sounds wrong.",
+                "In English syntax, word order is very important."
+            ]
+        }
+    ],
+    "stolid": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "calm and showing little emotion",
+            "synonyms": [
+                "unemotional",
+                "steady",
+                "impassive",
+                "reserved"
+            ],
+            "examples": [
+                "He remained stolid even when the news was bad.",
+                "The character had a stolid expression during the interview."
+            ]
+        }
+    ],
+    "smoker": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a device used in beekeeping that produces smoke to calm bees",
+            "synonyms": [
+                "beekeeping smoker",
+                "smoke device"
+            ],
+            "examples": [
+                "He lit the smoker before opening the hive.",
+                "The beekeeper used the smoker gently to calm the bees."
+            ]
+        }
+    ],
+    "sally": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a sudden short attack or action, often from a defensive position",
+            "synonyms": [
+                "sortie",
+                "attack",
+                "raid",
+                "thrust"
+            ],
+            "examples": [
+                "They made a sally from the fort at dawn.",
+                "The soldiers launched a sally to push back the enemy."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to make a sudden attack or escape briefly from a place under control",
+            "synonyms": [
+                "sortie",
+                "launch",
+                "attack"
+            ],
+            "examples": [
+                "The defenders sallied out to secure the bridge.",
+                "They sallied forth and then retreated quickly."
+            ]
+        }
+    ],
+    "sortie": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a sudden short military attack, often from a position of defense",
+            "synonyms": [
+                "sally",
+                "raid",
+                "attack",
+                "breakout"
+            ],
+            "examples": [
+                "The guards made a sortie before sunrise.",
+                "Their sortie disrupted the enemy’s supplies."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a short trip or outing, used in informal modern english",
+            "synonyms": [
+                "trip",
+                "outing",
+                "journey"
+            ],
+            "examples": [
+                "We planned a quick sortie to buy groceries.",
+                "The kids took a sortie into town to see the fireworks."
+            ]
+        }
+    ],
+    "shears": [
+        {
+            "part_of_speech": "noun",
+            "definition": "tools with two sharp blades used for cutting, usually metal or cloth",
+            "synonyms": [
+                "scissors",
+                "cutters"
+            ],
+            "examples": [
+                "Use the shears to cut the thick paper.",
+                "The tailor’s shears were sharpened before the job."
+            ]
+        }
+    ],
+    "scrip": [
+        {
+            "part_of_speech": "noun",
+            "definition": "written tokens or paper money used instead of regular currency, usually for a special purpose",
+            "synonyms": [
+                "vouchers",
+                "tickets",
+                "token money"
+            ],
+            "examples": [
+                "The store accepted scrip for the promotion.",
+                "They gave workers scrip rather than cash during the event."
+            ]
+        }
+    ],
+    "shaven": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "smooth and having hair removed, especially from the face or head",
+            "synonyms": [
+                "shaved",
+                "smooth",
+                "bare"
+            ],
+            "examples": [
+                "He has a shaven face every morning.",
+                "After the haircut, his head looked shaven."
+            ]
+        }
+    ],
+    "synecdoche": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a figure of speech where a part is used to represent the whole or the whole represents a part",
+            "synonyms": [
+                "part-for-whole",
+                "figure of speech",
+                "substitution"
+            ],
+            "examples": [
+                "In the phrase, synecdoche is used when a part stands for the whole.",
+                "He described the team as ten players, a form of synecdoche."
+            ]
+        }
+    ],
+    "snore": [
+        {
+            "part_of_speech": "verb",
+            "definition": "to make a loud, rough sound while sleeping because air flow is blocked",
+            "synonyms": [
+                "sleep loudly",
+                "make noise while sleeping"
+            ],
+            "examples": [
+                "He snores every night.",
+                "The noise woke me up because she was snoring."
+            ]
+        }
+    ],
+    "sneeze": [
+        {
+            "part_of_speech": "verb",
+            "definition": "to suddenly push air out through the nose and mouth because your body is irritated",
+            "synonyms": [
+                "blow",
+                "sniff"
+            ],
+            "examples": [
+                "She sneezed twice in the meeting.",
+                "I felt a cold coming when I started to sneeze."
+            ]
+        }
+    ],
+    "slacker": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a person who avoids work or responsibility and does not try hard",
+            "synonyms": [
+                "lazy person",
+                "shirker",
+                "sluggard",
+                "idler"
+            ],
+            "examples": [
+                "The team needed to remove the slacker who kept missing deadlines.",
+                "Don’t let a slacker ruin the group’s progress."
+            ]
+        }
+    ],
+    "stake": [
+        {
+            "part_of_speech": "noun",
+            "definition": "something valuable that you risk losing in order to achieve something",
+            "synonyms": [
+                "risk",
+                "investment",
+                "bet",
+                "at stake"
+            ],
+            "examples": [
+                "He has a big stake in the company’s success.",
+                "There is a lot at stake in this decision."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to put money or value on an outcome, especially in gambling or a bet",
+            "synonyms": [
+                "bet",
+                "place a bet",
+                "gamble"
+            ],
+            "examples": [
+                "She staked $50 on the winner.",
+                "They staked everything on one match."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a wooden or metal post used to support or mark something",
+            "synonyms": [
+                "post",
+                "peg",
+                "marker"
+            ],
+            "examples": [
+                "The tent is held up by stakes.",
+                "We used stakes to mark the path."
+            ]
+        }
+    ],
+    "silex": [
+        {
+            "part_of_speech": "noun",
+            "definition": "flint, a hard stone used to make sharp tools or for fire-making",
+            "synonyms": [
+                "flint"
+            ],
+            "examples": [
+                "Old knives were made from silex.",
+                "Silex was used in early tool-making."
+            ]
+        }
+    ],
+    "sort": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a type or kind of person or thing",
+            "synonyms": [
+                "type",
+                "kind",
+                "category",
+                "variety"
+            ],
+            "examples": [
+                "What sort of music do you like?",
+                "That sort of behavior is not acceptable."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to separate things into groups based on similarities or rules",
+            "synonyms": [
+                "classify",
+                "separate",
+                "organize",
+                "sort out"
+            ],
+            "examples": [
+                "Please sort the papers by date.",
+                "They sorted the coins into different piles."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to solve or deal with a problem",
+            "synonyms": [
+                "resolve",
+                "fix",
+                "deal with",
+                "work out"
+            ],
+            "examples": [
+                "We need to sort this issue quickly.",
+                "I’ll try to sort out the schedule."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to choose something after considering options",
+            "synonyms": [
+                "select",
+                "pick",
+                "choose"
+            ],
+            "examples": [
+                "Sort a time that works for you.",
+                "We sorted the options and agreed on one."
+            ]
+        }
+    ],
+    "sigmatism": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a speech problem where the sounds s and sh are pronounced incorrectly",
+            "synonyms": [
+                "speech sound disorder"
+            ],
+            "examples": [
+                "Sigmatism can affect pronunciation in young children.",
+                "The speech therapist discussed sigmatism and exercises for it."
+            ]
+        }
+    ],
+    "scent": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a distinctive smell",
+            "synonyms": [
+                "odor",
+                "smell",
+                "aroma",
+                "perfume"
+            ],
+            "examples": [
+                "The scent of coffee filled the kitchen.",
+                "She noticed a sweet scent in the room."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to have a smell that can be detected, often pleasant or noticeable",
+            "synonyms": [
+                "smell",
+                "give off scent"
+            ],
+            "examples": [
+                "The flowers scent the air near the window.",
+                "The sauce scents the whole kitchen."
+            ]
+        }
+    ],
+    "scarper": [
+        {
+            "part_of_speech": "verb",
+            "definition": "to run away quickly, used in informal british english",
+            "synonyms": [
+                "run away",
+                "flee",
+                "bolt",
+                "escape"
+            ],
+            "examples": [
+                "When the police arrived, he scarpered at once.",
+                "He scarpered after realizing he was caught."
+            ]
+        }
+    ],
+    "stay": [
+        {
+            "part_of_speech": "verb",
+            "definition": "to remain in a place or continue in an activity",
+            "synonyms": [
+                "remain",
+                "continue",
+                "stay put"
+            ],
+            "examples": [
+                "Please stay here until your name is called.",
+                "I stayed at home because it was raining."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to avoid harming or stopping something by keeping it from changing",
+            "synonyms": [
+                "pause",
+                "halt",
+                "prevent"
+            ],
+            "examples": [
+                "The doctor advised her to stay calm during the test.",
+                "The court issued a ruling to stay the action."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a rest period or period of lodging, often in a hotel",
+            "synonyms": [
+                "visit",
+                "lodging",
+                "residence"
+            ],
+            "examples": [
+                "We booked a stay at a small apartment downtown.",
+                "Her stay in the city lasted two weeks."
+            ]
+        }
+    ],
+    "sheet": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a large flat piece of material, such as cloth, paper, or metal",
+            "synonyms": [
+                "panel",
+                "flat piece",
+                "layer"
+            ],
+            "examples": [
+                "She folded the sheet of paper into quarters.",
+                "They used a sheet of metal to cover the hole."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a large piece of cloth used in beds",
+            "synonyms": [
+                "bed sheet",
+                "bedding"
+            ],
+            "examples": [
+                "I need to wash the sheet before guests arrive.",
+                "The top sheet was too small for the mattress."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a thin layer or covering of something, often liquid",
+            "synonyms": [
+                "layer",
+                "film"
+            ],
+            "examples": [
+                "Rain fell like a sheet across the windshield.",
+                "The paint formed a smooth sheet on the wall."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to cover something with a sheet or flat covering",
+            "synonyms": [
+                "cover",
+                "coat",
+                "wrap"
+            ],
+            "examples": [
+                "They sheeted the furniture to protect it from dust.",
+                "The workers sheeted the area overnight."
     "supple": [
         {
             "part_of_speech": "adjective",

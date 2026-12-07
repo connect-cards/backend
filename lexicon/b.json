@@ -3561,5 +3561,315 @@
                 "Stop being braggy and just tell us the facts."
             ]
         }
+    ],
+    "belie": [
+        {
+            "part_of_speech": "verb",
+            "definition": "to give a false impression by hiding the truth",
+            "synonyms": [
+                "contradict",
+                "deny",
+                "disprove",
+                "show false"
+            ],
+            "examples": [
+                "His calm voice belied the fear he felt.",
+                "The bright cover belies the book’s serious content."
+            ]
+        }
+    ],
+    "burr": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a small rough edge or piece of hard material left after cutting or shaping",
+            "synonyms": [
+                "rough edge",
+                "rag",
+                "nib",
+                "edge"
+            ],
+            "examples": [
+                "The metal part had a burr that needed sanding.",
+                "Use a tool to remove the burr from the hole."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a seed pod or plant structure that sticks to clothes and animals",
+            "synonyms": [
+                "bur",
+                "seed burr"
+            ],
+            "examples": [
+                "We found burrs on our shoes after walking in the field.",
+                "The dog’s fur was full of burrs."
+            ]
+        }
+    ],
+    "bozo": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a silly or foolish person, used as an insult",
+            "synonyms": [
+                "idiot",
+                "fool",
+                "jerk",
+                "nincompoop"
+            ],
+            "examples": [
+                "Don’t call people a bozo during an argument.",
+                "He made a mistake, but he’s not a bozo."
+            ]
+        }
+    ],
+    "butinsky": [
+        {
+            "part_of_speech": "noun",
+            "definition": "an offensive name for a person who behaves rudely or foolishly",
+            "synonyms": [
+                "idiot",
+                "jerk",
+                "fool",
+                "lout"
+            ],
+            "examples": [
+                "He insulted her with the name butinsky, which was not acceptable.",
+                "The group asked him to stop using butinsky as a joke."
+            ]
+        }
+    ],
+    "bristly": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "covered with stiff, rough hair or fur that stands up",
+            "synonyms": [
+                "spiky",
+                "hairy",
+                "rough",
+                "thorny"
+            ],
+            "examples": [
+                "The dog’s coat was bristly after it got wet.",
+                "He brushed the bristly weeds away from his shoes."
+            ]
+        }
+    ],
+    "bourdon": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a long, steady organ pipe tone or a type of organ stop that produces it",
+            "synonyms": [
+                "drone"
+            ],
+            "examples": [
+                "The bourdon added a low, constant sound to the music.",
+                "The composer requested a bourdon for a calm effect."
+            ]
+        }
+    ],
+    "bench": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a long seat, often in a park or school, with no back",
+            "synonyms": [
+                "seat",
+                "bench seat"
+            ],
+            "examples": [
+                "We sat on a bench near the entrance.",
+                "The students waited on the bench after class."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a long flat table used for working, especially in shops or laboratories",
+            "synonyms": [
+                "workbench"
+            ],
+            "examples": [
+                "He fixed the bike on the bench in the garage.",
+                "The lab keeps instruments on a metal bench."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to stop using or to place someone so they do not play or participate",
+            "synonyms": [
+                "suspend",
+                "drop",
+                "leave out"
+            ],
+            "examples": [
+                "The coach benched him for the next match.",
+                "She was benched after not meeting training expectations."
+            ]
+        }
+    ],
+    "bar": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a place where people buy and drink alcoholic drinks",
+            "synonyms": [
+                "pub",
+                "tavern",
+                "cocktail bar"
+            ],
+            "examples": [
+                "We met friends at a bar after work.",
+                "The bar was crowded on Friday night."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a long narrow piece or strip of something",
+            "synonyms": [
+                "rod",
+                "strip",
+                "slat"
+            ],
+            "examples": [
+                "She bought a bar of chocolate.",
+                "The fence has a metal bar across it."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a counter in a building where services are given, such as drinks or food",
+            "synonyms": [
+                "counter"
+            ],
+            "examples": [
+                "He ordered at the bar near the window.",
+                "They sat at the bar and talked."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a building area where legal proceedings happen for a lawyer, used in some contexts",
+            "synonyms": [
+                "legal practice"
+            ],
+            "examples": [
+                "He worked hard to enter the bar.",
+                "She was called to the bar last year."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to stop or limit something by using something as a barrier",
+            "synonyms": [
+                "block",
+                "stop",
+                "barrier",
+                "prevent"
+            ],
+            "examples": [
+                "The snowstorm barred access to the road.",
+                "They barred the door to keep people out."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to prevent someone from doing something by official rules",
+            "synonyms": [
+                "prohibit",
+                "ban",
+                "forbid",
+                "restrict"
+            ],
+            "examples": [
+                "The policy bars employees from sharing customer data.",
+                "The court barred him from returning."
+            ]
+        }
+    ],
+    "bobbin": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a small cylindrical object that thread or yarn is wound around",
+            "synonyms": [
+                "spool",
+                "reel",
+                "winder"
+            ],
+            "examples": [
+                "The sewing machine needs a bobbin of thread.",
+                "She replaced the bobbin before starting the next stitch."
+            ]
+        }
+    ],
+    "bald": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "having little or no hair on the head",
+            "synonyms": [
+                "hairless",
+                "shaved",
+                "thinning-haired"
+            ],
+            "examples": [
+                "My uncle is bald now.",
+                "He wore a hat because he felt bald without it."
+            ]
+        },
+        {
+            "part_of_speech": "adjective",
+            "definition": "without covering or decoration in a simple, plain way",
+            "synonyms": [
+                "plain",
+                "bare",
+                "simple",
+                "unadorned"
+            ],
+            "examples": [
+                "The bald wall looked unfinished.",
+                "She wrote a bald statement with no details."
+            ]
+        }
+    ],
+    "beardless": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "without facial hair",
+            "synonyms": [
+                "hairless",
+                "smooth-faced",
+                "clean-shaven"
+            ],
+            "examples": [
+                "He looked younger because he was beardless.",
+                "The portrait shows a beardless man."
+            ]
+        }
+    ],
+    "bollard": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a short, strong post on a dock or pavement used to tie up boats or block vehicles",
+            "synonyms": [
+                "post",
+                "mooring post",
+                "barrier post"
+            ],
+            "examples": [
+                "The rope was tied to a bollard at the dock.",
+                "Cars must not pass the bollards near the entrance."
+            ]
+        }
+    ],
+    "brocard": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a saying or rule, often in mathematics or philosophy, that explains a general principle",
+            "synonyms": [
+                "maxim",
+                "saying",
+                "principle"
+            ],
+            "examples": [
+                "The textbook included a brocard about symmetry.",
+                "They discussed a brocard that guides problem-solving."
+            ]
+        }
     ]
 }

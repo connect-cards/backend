@@ -516,5 +516,104 @@
                 "He wrote a jeremiad describing the city’s troubles."
             ]
         }
+    ],
+    "jitters": [
+        {
+            "part_of_speech": "noun",
+            "definition": "nervousness or slight fear, often before something important",
+            "synonyms": [
+                "nerves",
+                "anxiety",
+                "unease",
+                "nervousness"
+            ],
+            "examples": [
+                "I have the jitters before every interview.",
+                "She felt jitters when she stepped on stage."
+            ]
+        }
+    ],
+    "junk": [
+        {
+            "part_of_speech": "noun",
+            "definition": "items that are old, broken, or unwanted and have little value",
+            "synonyms": [
+                "rubbish",
+                "trash",
+                "debris",
+                "scrap"
+            ],
+            "examples": [
+                "We threw away the junk in the garage.",
+                "The box was full of junk from old projects."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "drug or illegal substances, used informally",
+            "synonyms": [
+                "drugs"
+            ],
+            "examples": [
+                "He got into trouble because of junk in his neighborhood."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to damage something so that it cannot be used anymore",
+            "synonyms": [
+                "ruin",
+                "destroy",
+                "wreck"
+            ],
+            "examples": [
+                "The careless mistake could junk the whole machine.",
+                "The crash junked the car."
+            ]
+        }
+    ],
+    "jaundiced": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "showing a bitter or negative attitude, often as if influenced by resentment",
+            "synonyms": [
+                "biased",
+                "cynical",
+                "hostile",
+                "disapproving"
+            ],
+            "examples": [
+                "His jaundiced view of the project made teamwork harder.",
+                "She gave a jaundiced opinion without looking at the facts."
+            ]
+        },
+        {
+            "part_of_speech": "adjective",
+            "definition": "yellowish in color, especially caused by illness",
+            "synonyms": [
+                "yellow",
+                "yellowish",
+                "sallow"
+            ],
+            "examples": [
+                "The doctor said her skin looked jaundiced.",
+                "After the illness, he stayed slightly jaundiced for a week."
+            ]
+        }
+    ],
+    "jetty": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a structure that extends from the shore into the water to help control waves or guide ships",
+            "synonyms": [
+                "pier",
+                "breakwater",
+                "dock"
+            ],
+            "examples": [
+                "The jetty protects the harbor from strong waves.",
+                "We walked along the jetty to watch the boats."
+            ]
+        }
     ]
 }

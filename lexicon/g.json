@@ -2476,5 +2476,125 @@
                 "A quiet grove behind the school is where they study."
             ]
         }
+    ],
+    "git": [
+        {
+            "part_of_speech": "noun",
+            "definition": "an offensive word for a stupid or unpleasant person",
+            "synonyms": [
+                "idiot",
+                "jerk",
+                "fool",
+                "lout"
+            ],
+            "examples": [
+                "Don’t insult people by calling them a git.",
+                "He was a git to the customer."
+            ]
+        }
+    ],
+    "glabrous": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "having no hair or no fuzz on the surface, especially in biology",
+            "synonyms": [
+                "hairless",
+                "smooth",
+                "naked"
+            ],
+            "examples": [
+                "The plant has glabrous leaves.",
+                "The seed is glabrous and shiny."
+            ]
+        }
+    ],
+    "gash": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a deep cut or wound in skin or another surface",
+            "synonyms": [
+                "cut",
+                "wound",
+                "slash",
+                "tear"
+            ],
+            "examples": [
+                "He had a gash on his hand from the broken glass.",
+                "The accident left a gash in the metal door."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to cut deeply with a sharp edge",
+            "synonyms": [
+                "cut",
+                "slash",
+                "slice",
+                "wound"
+            ],
+            "examples": [
+                "The knife gashed the wood.",
+                "She accidentally gashed her finger while cooking."
+            ]
+        }
+    ],
+    "glen": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a deep valley, often in scotland and ireland",
+            "synonyms": [
+                "valley",
+                "dell"
+            ],
+            "examples": [
+                "A small stream runs through the glen.",
+                "They stayed in a cabin in the glen."
+            ]
+        }
+    ],
+    "glut": [
+        {
+            "part_of_speech": "noun",
+            "definition": "too much of something available, causing prices to fall",
+            "synonyms": [
+                "surplus",
+                "excess",
+                "over supply"
+            ],
+            "examples": [
+                "A glut of goods lowered profits for many sellers.",
+                "They reduced production after the market glut appeared."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to fill or supply too much, often causing waste or lowering quality",
+            "synonyms": [
+                "flood",
+                "overfill",
+                "saturate",
+                "over supply"
+            ],
+            "examples": [
+                "The market was glutted with cheap products.",
+                "Don’t glut the schedule with too many activities."
+            ]
+        }
+    ],
+    "grainy": [
+        {
+            "part_of_speech": "adjective",
+            "definition": "having a rough, small-grain texture, often seen in images or surfaces",
+            "synonyms": [
+                "rough",
+                "speckled",
+                "granular",
+                "blurred"
+            ],
+            "examples": [
+                "The photo looks grainy because it was taken with low light.",
+                "The video became grainy when the signal dropped."
+            ]
+        }
     ]
 }

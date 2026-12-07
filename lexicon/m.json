@@ -3030,5 +3030,80 @@
                 "Add sugar to the mixture slowly."
             ]
         }
+    ],
+    "mislead": [
+        {
+            "part_of_speech": "verb",
+            "definition": "to cause someone to believe something that is not true",
+            "synonyms": [
+                "deceive",
+                "trick",
+                "misinform",
+                "lead astray"
+            ],
+            "examples": [
+                "The sign was misleading and led drivers to the wrong exit.",
+                "Don’t mislead people with unclear information."
+            ]
+        }
+    ],
+    "meddler": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a person who interferes in other people’s affairs without permission",
+            "synonyms": [
+                "interferer",
+                "intruder",
+                "busybody",
+                "do-gooder"
+            ],
+            "examples": [
+                "Stop acting like a meddler and mind your own business.",
+                "Everyone agreed the meddler made the situation worse."
+            ]
+        }
+    ],
+    "mock": [
+        {
+            "part_of_speech": "verb",
+            "definition": "to laugh at or show disrespect for someone or something",
+            "synonyms": [
+                "ridicule",
+                "make fun of",
+                "tease",
+                "deride"
+            ],
+            "examples": [
+                "He mocked her accent, which was unfair.",
+                "They mocked the idea during the presentation."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to imitate in order to show what is different or to test an idea",
+            "synonyms": [
+                "imitate",
+                "replicate",
+                "simulate",
+                "reproduce"
+            ],
+            "examples": [
+                "They mocked up the design before building it.",
+                "The team mocked the system to test the responses."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a joke or act meant to ridicule someone or something",
+            "synonyms": [
+                "ridicule",
+                "tease",
+                "mockery"
+            ],
+            "examples": [
+                "The prank turned into mock and hurt his feelings.",
+                "Her comment was not a joke, it was mock."
+            ]
+        }
     ]
 }

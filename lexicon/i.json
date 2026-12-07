@@ -2497,5 +2497,58 @@
                 "They arranged the interment with the cemetery office."
             ]
         }
+    ],
+    "incursion": [
+        {
+            "part_of_speech": "noun",
+            "definition": "an attack or entry into an area, often by force",
+            "synonyms": [
+                "invasion",
+                "raid",
+                "attack",
+                "foray"
+            ],
+            "examples": [
+                "The incursion caused damage to nearby villages.",
+                "They stopped the incursion before it reached the city."
+            ]
+        }
+    ],
+    "iron": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a chemical element, a metal used in building and making tools",
+            "synonyms": [
+                "fe"
+            ],
+            "examples": [
+                "Iron is used to make steel.",
+                "The pot is made from iron."
+            ]
+        },
+        {
+            "part_of_speech": "noun",
+            "definition": "a frame or bar of metal used in fencing or in tools",
+            "synonyms": [
+                "metal bar",
+                "metal rod"
+            ],
+            "examples": [
+                "The gate has iron bars.",
+                "He repaired the iron on the window."
+            ]
+        },
+        {
+            "part_of_speech": "verb",
+            "definition": "to press and smooth fabric using a heated iron",
+            "synonyms": [
+                "press",
+                "iron out"
+            ],
+            "examples": [
+                "She irons the shirt every morning.",
+                "Remember to iron the sleeves first."
+            ]
+        }
     ]
 }

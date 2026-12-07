@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-11",
+    "groups": [
+        {
+            "id": "2027-01-11-g1",
+            "type": "emotional_tone",
+            "difficulty": "easy",
+            "title": "nervous feelings",
+            "words": [
+                "jittery",
+                "uneasy",
+                "edgy",
+                "tense"
+            ]
+        },
+        {
+            "id": "2027-01-11-g2",
+            "type": "semantic_field",
+            "difficulty": "medium",
+            "title": "study of language",
+            "words": [
+                "syntax",
+                "phoneme",
+                "lexicon",
+                "morpheme"
+            ]
+        },
+        {
+            "id": "2027-01-11-g3",
+            "type": "informal_register",
+            "difficulty": "hard",
+            "title": "criticize informally",
+            "words": [
+                "rag",
+                "slam",
+                "diss",
+                "trash"
+            ]
+        },
+        {
+            "id": "2027-01-11-g4",
+            "type": "sound_association",
+            "difficulty": "very_hard",
+            "title": "low sounds",
+            "words": [
+                "drone",
+                "thrum",
+                "hum",
+                "bourdon"
+            ]
+        }
+    ]
+}

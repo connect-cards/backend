@@ -1092,5 +1092,48 @@
                 "The group is vocal in its criticism."
             ]
         }
+    ],
+    "verso": [
+        {
+            "part_of_speech": "noun",
+            "definition": "the back page of a leaf in a book, especially in older manuscripts",
+            "synonyms": [
+                "back",
+                "rear"
+            ],
+            "examples": [
+                "In the manuscript, the note appears on the verso.",
+                "The editor described changes on the verso page."
+            ]
+        }
+    ],
+    "vale": [
+        {
+            "part_of_speech": "noun",
+            "definition": "a valley, often in a peaceful rural landscape",
+            "synonyms": [
+                "valley",
+                "dell",
+                "glen"
+            ],
+            "examples": [
+                "The town is surrounded by hills and a long vale.",
+                "We hiked through a quiet vale at sunrise."
+            ]
+        }
+    ],
+    "vig": [
+        {
+            "part_of_speech": "noun",
+            "definition": "extra money charged for making a loan or bet, often in informal contexts",
+            "synonyms": [
+                "interest",
+                "fee"
+            ],
+            "examples": [
+                "They agreed on the vig before the loan was finalized.",
+                "The vig made the cost much higher."
+            ]
+        }
     ]
 }

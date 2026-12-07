@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-29",
+    "groups": [
+        {
+            "id": "2027-01-29-g1",
+            "type": "morphological_family",
+            "difficulty": "easy",
+            "title": "seeing forms",
+            "words": [
+                "optic",
+                "optical",
+                "optics",
+                "optician"
+            ]
+        },
+        {
+            "id": "2027-01-29-g2",
+            "type": "informal_register",
+            "difficulty": "medium",
+            "title": "money slang",
+            "words": [
+                "dough",
+                "brass",
+                "scrip",
+                "gelt"
+            ]
+        },
+        {
+            "id": "2027-01-29-g3",
+            "type": "profession_domain",
+            "difficulty": "hard",
+            "title": "printing terms",
+            "words": [
+                "quoin",
+                "forme",
+                "lead",
+                "sort"
+            ]
+        },
+        {
+            "id": "2027-01-29-g4",
+            "type": "literary_register",
+            "difficulty": "very_hard",
+            "title": "sorrowful",
+            "words": [
+                "doleful",
+                "lachrymose",
+                "plangent",
+                "threnodic"
+            ]
+        }
+    ]
+}

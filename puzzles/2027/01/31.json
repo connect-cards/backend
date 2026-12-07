@@ -1,0 +1,53 @@
+{
+    "date": "2027-01-31",
+    "groups": [
+        {
+            "id": "2027-01-31-g1",
+            "type": "semantic_field",
+            "difficulty": "easy",
+            "title": "smells",
+            "words": [
+                "aroma",
+                "odor",
+                "reek",
+                "scent"
+            ]
+        },
+        {
+            "id": "2027-01-31-g2",
+            "type": "etymological_relation",
+            "difficulty": "medium",
+            "title": "teeth roots",
+            "words": [
+                "dental",
+                "dentate",
+                "indent",
+                "denticle"
+            ]
+        },
+        {
+            "id": "2027-01-31-g3",
+            "type": "informal_register",
+            "difficulty": "hard",
+            "title": "leave quickly",
+            "words": [
+                "bolt",
+                "scarper",
+                "skedaddle",
+                "vamoose"
+            ]
+        },
+        {
+            "id": "2027-01-31-g4",
+            "type": "profession_domain",
+            "difficulty": "very_hard",
+            "title": "ship rigging",
+            "words": [
+                "shroud",
+                "stay",
+                "halyard",
+                "sheet"
+            ]
+        }
+    ]
+}
